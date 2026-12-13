@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABHC (E-7) Exam Study Guide — Jan 2027 Cycle</title>
+  <meta name="description" content="Unofficial Navy ABH E-7 (ABHC) Advancement Exam Study Guide aligned to the January 2027 Bibliography. Local-only profile weighting, quizzes, flashcards, cheat sheets, and bib tracker." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar / Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">ABHC</div>
+        <div class="brand-text">
+          <strong>E-7 Study Guide</strong>
+          <span>Jan 2027 Bib · Cycle 272</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-btn active" data-view="dashboard">
+          <span class="nav-icon" aria-hidden="true">◈</span>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-btn" data-view="quiz">
+          <span class="nav-icon" aria-hidden="true">✎</span>
+          <span>Practice Quiz</span>
+        </button>
+        <button class="nav-btn" data-view="flashcards">
+          <span class="nav-icon" aria-hidden="true">⧉</span>
+          <span>Flashcards</span>
+        </button>
+        <button class="nav-btn" data-view="cheatsheets">
+          <span class="nav-icon" aria-hidden="true">▤</span>
+          <span>Quick Ref</span>
+        </button>
+        <button class="nav-btn" data-view="bib">
+          <span class="nav-icon" aria-hidden="true">☰</span>
+          <span>Bib Tracker</span>
+          <span class="nav-pill" id="bibCountPill">22</span>
+        </button>
+        <button class="nav-btn" data-view="profile">
+          <span class="nav-icon" aria-hidden="true">⚙</span>
+          <span>My Profile</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-ghost btn-sm full-width" id="themeToggle" type="button">
+          <span id="themeIcon">☀</span> Toggle Light Mode
+        </button>
+        <p class="privacy-note">
+          🔒 100% browser-local. No PII, logins, or tracking. Unofficial study aid—always verify against official Navy pubs.
+        </p>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Mobile Header -->
+      <header class="mobile-header">
+        <button class="icon-btn" id="menuToggle" type="button" aria-label="Toggle menu">☰</button>
+        <strong>ABHC E-7 Study Guide</strong>
+        <button class="icon-btn" id="mobileThemeToggle" type="button" aria-label="Toggle theme">☀</button>
+      </header>
+
+      <!-- Views Container -->
+      <section class="view active" id="view-dashboard" aria-label="Dashboard"></section>
+      <section class="view" id="view-quiz" aria-label="Practice Quiz"></section>
+      <section class="view" id="view-flashcards" aria-label="Flashcards"></section>
+      <section class="view" id="view-cheatsheets" aria-label="Quick Reference"></section>
+      <section class="view" id="view-bib" aria-label="Bibliography Tracker"></section>
+      <section class="view" id="view-profile" aria-label="Profile Calibrator"></section>
+    </main>
+  </div>
+
+  <!-- Data Modules (no build step, works on GitHub Pages and file://) -->
+  <script src="js/data-bib.js"></script>
+  <script src="js/data-questions.js"></script>
+  <script src="js/data-flashcards.js"></script>
+  <script src="js/data-cheatsheets.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Never commit raw Navy manuals, personal profile sheets, or PII
+*.pdf
+*.png
+*.jpg
+*.jpeg
+.DS_Store
+abhc-e7-study-progress.json
