@@ -5,7 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ABHC (E-7) Exam Study Guide — Jan 2027 Cycle</title>
   <meta name="description" content="Unofficial Navy ABH E-7 (ABHC) Advancement Exam Study Guide aligned to the January 2027 Bibliography. Local-only profile weighting, quizzes, flashcards, cheat sheets, and bib tracker." />
-  <link rel="stylesheet" href="css/styles.css?v=2026.12.12" />
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem("abhc_e7_study_guide_v1");
+        var saved = raw ? JSON.parse(raw).theme : "system";
+        var theme = (saved === "light" || saved === "dark")
+          ? saved
+          : (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css?v=2026.12.12.2" />
 </head>
 <body>
   <div class="app-shell">
@@ -54,7 +66,7 @@
         <p class="privacy-note">
           🔒 100% browser-local. No PII, logins, or tracking. Unofficial study aid—always verify against official Navy pubs.
         </p>
-        <p class="version-note" id="appVersion">2026.12.12</p>
+        <p class="version-note" id="appVersion">2026.12.12.2</p>
       </div>
     </aside>
 
@@ -78,10 +90,10 @@
   </div>
 
   <!-- Data Modules (no build step, works on GitHub Pages and file://) -->
-  <script src="js/data-bib.js?v=2026.12.12"></script>
-  <script src="js/data-questions.js?v=2026.12.12"></script>
-  <script src="js/data-flashcards.js?v=2026.12.12"></script>
-  <script src="js/data-cheatsheets.js?v=2026.12.12"></script>
-  <script src="js/app.js?v=2026.12.12"></script>
+  <script src="js/data-bib.js?v=2026.12.12.2"></script>
+  <script src="js/data-questions.js?v=2026.12.12.2"></script>
+  <script src="js/data-flashcards.js?v=2026.12.12.2"></script>
+  <script src="js/data-cheatsheets.js?v=2026.12.12.2"></script>
+  <script src="js/app.js?v=2026.12.12.2"></script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const APP_VERSION = "2026.12.12";
+  const APP_VERSION = "2026.12.12.2";
   const STORAGE_KEY = "abhc_e7_study_guide_v1";
   const TOPICS = window.ABHC_TOPICS || [];
   const BIB = window.ABHC_BIB || [];
@@ -12,7 +12,7 @@
   const JERSEYS = window.FLIGHT_DECK_JERSEYS || [];
 
   const defaultState = () => ({
-    theme: "dark",
+    theme: "system",
     examDate: "2027-01-21",
     // Candidate enters their own NSIPS percentiles (0–99 or null) — stays strictly in their browser
     percentiles: {
@@ -145,10 +145,18 @@
       });
   }
 
+  function resolvedTheme() {
+    if (state.theme === "light" || state.theme === "dark") return state.theme;
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches
+      ? "light"
+      : "dark";
+  }
+
   function applyTheme() {
-    document.documentElement.setAttribute("data-theme", state.theme);
-    const label = state.theme === "dark" ? "Toggle Light Mode" : "Toggle Dark Mode";
-    const icon = state.theme === "dark" ? "☀" : "☾";
+    const active = resolvedTheme();
+    document.documentElement.setAttribute("data-theme", active);
+    const label = active === "dark" ? "Toggle Light Mode" : "Toggle Dark Mode";
+    const icon = active === "dark" ? "☀" : "☾";
     const btn = document.getElementById("themeToggle");
     if (btn) btn.innerHTML = `<span id="themeIcon">${icon}</span> ${label}`;
     const mbtn = document.getElementById("mobileThemeToggle");
@@ -994,10 +1002,18 @@
     });
 
     const toggleTheme = () => {
-      state.theme = state.theme === "dark" ? "light" : "dark";
+      state.theme = resolvedTheme() === "dark" ? "light" : "dark";
       saveState();
       applyTheme();
     };
+    if (window.matchMedia) {
+      const mq = window.matchMedia("(prefers-color-scheme: light)");
+      const onSystemChange = () => {
+        if (state.theme === "system") applyTheme();
+      };
+      if (mq.addEventListener) mq.addEventListener("change", onSystemChange);
+      else if (mq.addListener) mq.addListener(onSystemChange);
+    }
     document.getElementById("themeToggle").addEventListener("click", toggleTheme);
     document.getElementById("mobileThemeToggle").addEventListener("click", toggleTheme);
     document.getElementById("menuToggle").addEventListener("click", () => {

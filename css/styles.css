@@ -8,6 +8,8 @@
   --text-muted: #93a4be;
   --accent: #eab308;       /* Anchor Gold */
   --accent-soft: rgba(234, 179, 8, 0.14);
+  --btn-primary-bg: #eab308;
+  --btn-primary-text: #0b1220;
   --sky: #38bdf8;
   --sky-soft: rgba(56, 189, 248, 0.14);
   --green: #22c55e;
@@ -31,6 +33,8 @@
   --text-muted: #4b5d78;
   --accent: #b45309;
   --accent-soft: rgba(180, 83, 9, 0.1);
+  --btn-primary-bg: #0f2b5c;   /* Crisp Navy Blue */
+  --btn-primary-text: #ffffff;
   --sky: #0284c7;
   --sky-soft: rgba(2, 132, 199, 0.1);
   --green: #15803d;
@@ -324,11 +328,11 @@ a:hover {
 .btn:active { transform: translateY(1px); }
 .btn:disabled { opacity: 0.45; cursor: not-allowed; }
 .btn-primary {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #0b1220;
+  background: var(--btn-primary-bg);
+  border-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
 }
-.btn-primary:hover { filter: brightness(1.06); background: var(--accent); }
+.btn-primary:hover { filter: brightness(1.08); background: var(--btn-primary-bg); }
 .btn-ghost {
   background: transparent;
   border-color: var(--border);
