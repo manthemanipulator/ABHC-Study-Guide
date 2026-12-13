@@ -509,8 +509,8 @@ window.ABHC_QUESTIONS = [
       "NAVEDTRA 14353A"
     ],
     answer: 0,
-    ref: "OPNAVINST 4660.3B — missing from local archive",
-    rationale: "OPNAVINST 4660.3B is the primary instruction for Navy Air Terminal Procedures. It is currently missing from the local manual folder and should be acquired for exam prep."
+    ref: "OPNAVINST 4660.3B",
+    rationale: "OPNAVINST 4660.3B (22 Mar 2019) is the primary instruction for Navy Air Terminal Procedures covering passenger/baggage/cargo handling, mail, and MEDEVAC documentation."
   },
   {
     id: "sa-4",
@@ -571,8 +571,8 @@ window.ABHC_QUESTIONS = [
       "OPNAV M-5100.23"
     ],
     answer: 1,
-    ref: "NAVSEAINST 4790.8D — missing from local archive",
-    rationale: "NAVSEAINST 4790.8D is the Ship's 3-M Manual (procedures for PMS, spot checks, CSMP, etc.). OPNAVINST 4790.4F is the higher-level 3-M Policy instruction."
+    ref: "NAVSEAINST 4790.8D",
+    rationale: "NAVSEAINST 4790.8D (17 Jun 2021) is the Ship's 3-M Manual (procedures for PMS, spot checks, CSMP, etc.). OPNAVINST 4790.4F is the higher-level 3-M Policy instruction."
   },
   {
     id: "mm-2",
@@ -648,5 +648,35 @@ window.ABHC_QUESTIONS = [
     answer: 1,
     ref: "NAVSEAINST 4790.8D",
     rationale: "Integrity in 3-M is non-negotiable. Pencil-whipping hides real risk; Chiefs protect honest reporting, prioritize safety-of-flight/ship checks, document real deferrals/feedback reports, and drive supply resolution."
+  },
+  {
+    id: "sa-7",
+    topic: "shore-air-terminal",
+    level: "E-7",
+    question: "Under OPNAVINST 4660.3B, who designates the Air Terminal Officer (ATO) to manage air terminal functions at a naval installation providing air terminal services?",
+    options: [
+      "The installation Commanding Officer (as a primary or collateral duty)",
+      "The embarked Air Wing Commander only",
+      "The senior passenger on the manifest",
+      "The NAVSEA Safety Officer"
+    ],
+    answer: 0,
+    ref: "OPNAVINST 4660.3B (p. 2, Sec 5a)",
+    rationale: "Installation Commanding Officers designate an Air Terminal Officer (officer, enlisted, or civilian) as a primary or collateral duty to manage air terminal operations."
+  },
+  {
+    id: "mm-7",
+    topic: "mmm-safety",
+    level: "E-7",
+    question: "In the base OPNAV M-5100.23 Navy Safety and Occupational Health Manual, what is the primary subject of Chapter 4?",
+    options: [
+      "Aviation arresting gear overhaul tolerances",
+      "Safety and Occupational Health Councils and Committees",
+      "Shipboard tow tractor hydraulic fluid specs",
+      "Passenger customs and baggage claims"
+    ],
+    answer: 1,
+    ref: "OPNAV M-5100.23 (Ch 4 — verify Change-3)",
+    rationale: "Chapter 4 of OPNAV M-5100.23 addresses SOH Councils and Committees. Always double-check against Change-3 once verified."
   }
 ];

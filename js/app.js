@@ -208,7 +208,7 @@
         <div>
           <strong>Manual Status Alert:</strong>
           <strong>${pendingCount} pending update${pendingCount === 1 ? "" : "s"}</strong> (NSTM 555 Rev 17 &amp; NSTM 634 Rev 4) and
-          <strong>${missingCount} missing from local archive</strong> (19-1-163, 51-5-31, 4790.8D, M-5100.23, 4660.3B).
+          <strong>${missingCount} missing from local archive</strong> (NAVAIR 19-1-163 &amp; 51-5-31).
           <a href="#" data-go="bib">Open Bib Tracker →</a>
         </div>
       </div>

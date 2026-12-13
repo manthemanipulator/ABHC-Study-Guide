@@ -220,8 +220,8 @@ window.ABHC_BIB = [
     title: "Ships' Maintenance and Material Management (3-M) Manual",
     scope: "Entire Manual",
     topics: ["mmm-safety"],
-    status: "missing",
-    localNote: "Not found in local manuals folder (only 4790.4F policy is in Random Air Info)."
+    status: "current",
+    localNote: "Other Manuals/4790.8D.pdf (17 Jun 2021) verified in archive."
   },
   {
     id: "opnav-m-5100-23",
@@ -229,8 +229,8 @@ window.ABHC_BIB = [
     title: "Navy Safety and Occupational Health Manual",
     scope: "Chapter 4",
     topics: ["mmm-safety", "shore-air-terminal"],
-    status: "missing",
-    localNote: "Not found in local manuals folder — obtain before exam."
+    status: "current",
+    localNote: "Other Manuals/5100.23.pdf (5 Jun 2020) in archive — confirm Change-3 incorporated."
   },
   {
     id: "opnavinst-4660-3b",
@@ -238,8 +238,8 @@ window.ABHC_BIB = [
     title: "United States Navy Air Terminal Procedures",
     scope: "Entire Instruction",
     topics: ["shore-air-terminal"],
-    status: "missing",
-    localNote: "Not found in local manuals folder — obtain before exam."
+    status: "current",
+    localNote: "Other Manuals/4660.3B.pdf (22 Mar 2019) verified in archive."
   },
   {
     id: "opnavinst-5100-19f",

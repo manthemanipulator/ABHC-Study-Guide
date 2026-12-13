@@ -67,7 +67,7 @@ window.ABHC_CHEATSHEETS = [
       "<strong>Airfield Lighting Colors:</strong> Runway edge = <strong>White</strong> (amber/yellow in caution segments). Taxiway edge = <strong>Blue</strong>.",
       "<strong>E28 Arresting Gear (51-5-31):</strong> Inspect pendant, tape, and anchoring after every arrestment before placing back in battery; coordinate runway status with Tower/Airfield Ops.",
       "<strong>Air Terminal HAZMAT (4660.3B):</strong> Verify declarations, packaging/labeling, compatibility segregation, weight & balance, and pilot-in-command notification before loading.",
-      "<strong>Gap Reminder:</strong> Obtain <code>NAVAIR 51-5-31</code> and <code>OPNAVINST 4660.3B</code> to replace missing local references."
+      "<strong>Gap Reminder:</strong> Obtain <code>NAVAIR 51-5-31</code> for E28 Arresting Gear WP 003 00 / 004 00 details."
     ]
   },
   {
@@ -79,7 +79,7 @@ window.ABHC_CHEATSHEETS = [
       "<strong>Spot Checks:</strong> Leadership tool to verify MRC compliance, safety/tag-out, proper tools, and sailor training — never a rubber stamp or gotcha exercise.",
       "<strong>Integrity Rule:</strong> Never pencil-whip PMS. Document honest deferrals, feedback reports, and CSMP entries; prioritize safety-of-flight/ship checks.",
       "<strong>Safety Hierarchy of Controls:</strong> Elimination/Substitution → Engineering → Administrative → PPE (last line of defense).",
-      "<strong>Gap Reminder:</strong> Obtain <code>NAVSEAINST 4790.8D</code> and <code>OPNAV M-5100.23</code> (Ch 4) locally."
+      "<strong>Archive Status:</strong> <code>4790.8D</code> (17 Jun 2021) verified. Confirm <code>OPNAV M-5100.23</code> includes Change-3."
     ]
   }
 ];

@@ -7,7 +7,7 @@ A clean, zero-backend, shareable **GitHub Pages** study guide built specifically
 ## Features
 
 - **Dashboard** — Exam countdown, 175-question topic blueprint, mastery progress bars, and live alert for pending/missing bibliography manuals.
-- **Practice Quiz (42 E-7 Questions)** — Chief-level supervisory judgment and technical fundamentals across all 7 exam topics, with manual citations, rationales, and **Weighted to My Profile** mode.
+- **Practice Quiz (44 E-7 Questions)** — Chief-level supervisory judgment and technical fundamentals across all 7 exam topics, with manual citations, rationales, and **Weighted to My Profile** mode.
 - **Active Recall Flashcards (35 Cards)** — Flip cards with keyboard shortcuts (`Space`, `←`/`→`, `K`, `R`) and review filtering.
 - **Quick-Reference Cheat Sheets** — High-yield study bullets for all 7 topics plus a color-coded Flight Deck Jersey guide.
 - **January 2027 Bibliography Tracker (22 Refs)** — Exact chapter/appendix/work-package scope, archive verification status, search/filter, and per-user completion checkboxes.
@@ -43,9 +43,10 @@ A clean, zero-backend, shareable **GitHub Pages** study guide built specifically
 - **Missing from local reference folder (verify you obtain these):**
   - `NAVAIR 19-1-163 (2023)` — WP 003 00 (A/S32A-49 Tow Tractor)
   - `NAVAIR 51-5-31 (2020)` — WP 003 00, 004 00 (E28 Emergency Runway Arresting Gear)
-  - `NAVSEAINST 4790.8D` — Ships' 3-M Manual
-  - `OPNAV M-5100.23 (with Change-3)` — Chapter 4
-  - `OPNAVINST 4660.3B` — U.S. Navy Air Terminal Procedures
+- **Recently Verified Locally:**
+  - `NAVSEAINST 4790.8D` (17 Jun 2021)
+  - `OPNAVINST 4660.3B` (22 Mar 2019)
+  - `OPNAV M-5100.23` (5 Jun 2020 — confirm Change-3 incorporated)
 
 ## Contributing Questions
 

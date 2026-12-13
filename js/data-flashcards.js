@@ -38,7 +38,7 @@ window.ABHC_FLASHCARDS = [
   // Shore-Based & Air Terminal
   { id: "fc-sa-1", topic: "shore-air-terminal", front: "Manual & WP for Shore-Based Airfield Marking & Lighting?", back: "NAVAIR 51-50AAA-2 (with Change-3), Work Package 003 13.", ref: "NAVAIR 51-50AAA-2" },
   { id: "fc-sa-2", topic: "shore-air-terminal", front: "Manual & WPs for E28 Emergency Runway Arresting Gear?", back: "NAVAIR 51-5-31 (2020), Work Packages 003 00 and 004 00. (Flagged: missing from local archive.)", ref: "NAVAIR 51-5-31" },
-  { id: "fc-sa-3", topic: "shore-air-terminal", front: "Instruction for U.S. Navy Air Terminal Procedures?", back: "OPNAVINST 4660.3B. (Flagged: missing from local archive.)", ref: "OPNAVINST 4660.3B" },
+  { id: "fc-sa-3", topic: "shore-air-terminal", front: "Instruction for U.S. Navy Air Terminal Procedures?", back: "OPNAVINST 4660.3B (22 Mar 2019) — covers facilities, ATO, passenger/baggage screening, cargo/HAZMAT, mail, and MEDEVAC.", ref: "OPNAVINST 4660.3B" },
   { id: "fc-sa-4", topic: "shore-air-terminal", front: "Airfield lighting colors: Runway edge vs. Taxiway edge?", back: "• Runway edge: White (amber/yellow in caution zones)\n• Taxiway edge: Blue", ref: "NAVAIR 51-50AAA-2" },
   { id: "fc-sa-5", topic: "shore-air-terminal", front: "Key HAZMAT air terminal checks before clearing cargo?", back: "Declaration/certification accuracy, compliant packaging & labels, compatibility segregation, weight & balance, and pilot-in-command notification.", ref: "OPNAVINST 4660.3B" },
 
