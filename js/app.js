@@ -2,6 +2,7 @@
 (() => {
   "use strict";
 
+  const APP_VERSION = "2026.12.12";
   const STORAGE_KEY = "abhc_e7_study_guide_v1";
   const TOPICS = window.ABHC_TOPICS || [];
   const BIB = window.ABHC_BIB || [];
@@ -984,6 +985,8 @@
   // ===================== GLOBAL LISTENERS =====================
   function init() {
     applyTheme();
+    const versionEl = document.getElementById("appVersion");
+    if (versionEl) versionEl.textContent = APP_VERSION;
     document.getElementById("bibCountPill").textContent = String(BIB.length);
 
     document.querySelectorAll(".nav-btn").forEach(btn => {

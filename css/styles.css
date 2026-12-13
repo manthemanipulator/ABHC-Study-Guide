@@ -182,6 +182,14 @@ a:hover {
   line-height: 1.4;
 }
 
+.version-note {
+  margin: 0;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  opacity: 0.85;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
 /* Main Content */
 .main-content {
   padding: 28px 34px 56px;
