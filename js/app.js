@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const APP_VERSION = "2026.12.12.2";
+  const APP_VERSION = "2026.12.12.4";
   const STORAGE_KEY = "abhc_e7_study_guide_v1";
   const TOPICS = window.ABHC_TOPICS || [];
   const BIB = window.ABHC_BIB || [];
@@ -13,6 +13,7 @@
 
   const defaultState = () => ({
     theme: "system",
+    seenWelcome: false,
     examDate: "2027-01-21",
     // Candidate enters their own NSIPS percentiles (0–99 or null) — stays strictly in their browser
     percentiles: {
@@ -445,7 +446,8 @@
                 <option value="10" ${String(quiz.count) === "10" ? "selected" : ""}>10 Questions</option>
                 <option value="15" ${String(quiz.count) === "15" ? "selected" : ""}>15 Questions</option>
                 <option value="25" ${String(quiz.count) === "25" ? "selected" : ""}>25 Questions</option>
-                <option value="all" ${String(quiz.count) === "all" ? "selected" : ""}>All Matching</option>
+                <option value="50" ${String(quiz.count) === "50" ? "selected" : ""}>50 Questions</option>
+                <option value="all" ${String(quiz.count) === "all" ? "selected" : ""}>All Matching (175-Q Full Mock)</option>
               </select>
             </label>
           </div>
@@ -1065,5 +1067,55 @@
     renderDashboard();
   }
 
-  document.addEventListener("DOMContentLoaded", init);
+  function maybeShowWelcomeModal() {
+    if (state.seenWelcome || hasProfileData()) return;
+    if (document.getElementById("welcomeModal")) return;
+
+    const backdrop = document.createElement("div");
+    backdrop.className = "modal-backdrop";
+    backdrop.id = "welcomeModal";
+    backdrop.setAttribute("role", "dialog");
+    backdrop.setAttribute("aria-modal", "true");
+    backdrop.setAttribute("aria-labelledby", "welcomeTitle");
+    backdrop.innerHTML = `
+      <div class="modal-card">
+        <span class="badge badge-gold" style="margin-bottom:10px;">Welcome, E-7 Candidate</span>
+        <h2 id="welcomeTitle">Tailor This Study Guide to You</h2>
+        <p>
+          Plug in your topic percentiles from your last NSIPS Profile Sheet and the quiz engine will automatically focus more questions on your weakest areas.
+        </p>
+        <p class="small">
+          🔒 <strong>100% private:</strong> Your numbers stay strictly in your own browser (<code>localStorage</code>) — nothing is uploaded or shared.
+        </p>
+        <div class="modal-actions">
+          <button class="btn btn-primary" id="welcomeGoProfile" type="button">Enter My Percentiles</button>
+          <button class="btn btn-ghost" id="welcomeDismiss" type="button">Maybe Later</button>
+        </div>
+      </div>
+    `;
+
+    const close = goProfile => {
+      state.seenWelcome = true;
+      saveState();
+      backdrop.remove();
+      document.removeEventListener("keydown", onEsc);
+      if (goProfile) navigate("profile");
+    };
+    const onEsc = e => {
+      if (e.key === "Escape") close(false);
+    };
+
+    backdrop.querySelector("#welcomeGoProfile").addEventListener("click", () => close(true));
+    backdrop.querySelector("#welcomeDismiss").addEventListener("click", () => close(false));
+    backdrop.addEventListener("click", e => {
+      if (e.target === backdrop) close(false);
+    });
+    document.addEventListener("keydown", onEsc);
+    document.body.appendChild(backdrop);
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    init();
+    maybeShowWelcomeModal();
+  });
 })();

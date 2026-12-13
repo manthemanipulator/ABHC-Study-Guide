@@ -7,7 +7,7 @@ A clean, zero-backend, shareable **GitHub Pages** study guide built specifically
 ## Features
 
 - **Dashboard** — Exam countdown, 175-question topic blueprint, mastery progress bars, and live alert for pending/missing bibliography manuals.
-- **Practice Quiz (44 E-7 Questions)** — Chief-level supervisory judgment and technical fundamentals across all 7 exam topics, with manual citations, rationales, and **Weighted to My Profile** mode.
+- **Practice Quiz (175 E-7 Questions — Full Mock Exam Bank)** — Chief-level supervisory judgment and technical fundamentals matched 1:1 to the real 175-question exam blueprint across all 7 topics, with manual citations, rationales, and **Weighted to My Profile** mode.
 - **Active Recall Flashcards (35 Cards)** — Flip cards with keyboard shortcuts (`Space`, `←`/`→`, `K`, `R`) and review filtering.
 - **Quick-Reference Cheat Sheets** — High-yield study bullets for all 7 topics plus a color-coded Flight Deck Jersey guide.
 - **January 2027 Bibliography Tracker (22 Refs)** — Exact chapter/appendix/work-package scope, archive verification status, search/filter, and per-user completion checkboxes.
