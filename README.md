@@ -37,16 +37,11 @@ A clean, zero-backend, shareable **GitHub Pages** study guide built specifically
 
 ## Current Bibliography Status Notes (Jan 2027)
 
-- **Pending Update:**
-  - `NAVSEA S9086-S3-STM-010 Vol-1 Ch-555` (Bib lists **Rev 17**, Section 1)
-  - `NAVSEA S9086-VG-STM-010 Vol-1 Ch-634` (Bib lists **Rev 4**)
-- **Missing from local reference folder (verify you obtain these):**
+- **Verified Current Locally (20 of 22):**
+  - All NATOPS, VLA, TRAMAN, `NSTM 555 Vol 1 Rev 17` (`30SEP23`), `NSTM 634 Vol 1` (confirmed current), `NAVSEAINST 4790.8D`, `OPNAVINST 4660.3B`, `OPNAVINST 5100.19F`, and `OPNAV M-5100.23` (confirm Change-3).
+- **Still Missing From Local Reference Folder (2 of 22):**
   - `NAVAIR 19-1-163 (2023)` — WP 003 00 (A/S32A-49 Tow Tractor)
   - `NAVAIR 51-5-31 (2020)` — WP 003 00, 004 00 (E28 Emergency Runway Arresting Gear)
-- **Recently Verified Locally:**
-  - `NAVSEAINST 4790.8D` (17 Jun 2021)
-  - `OPNAVINST 4660.3B` (22 Mar 2019)
-  - `OPNAV M-5100.23` (5 Jun 2020 — confirm Change-3 incorporated)
 
 ## Contributing Questions
 

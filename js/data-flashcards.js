@@ -17,8 +17,8 @@ window.ABHC_FLASHCARDS = [
   // Firefighting Afloat
   { id: "fc-ff-1", topic: "firefighting-afloat", front: "4 Classes of Fire (A, B, C, D) in shipboard/aircraft firefighting", back: "• A: Ordinary combustibles (wood, cloth, paper)\n• B: Flammable liquids/fuels/oils\n• C: Energized electrical equipment\n• D: Combustible metals (magnesium, titanium)", ref: "NSTM 555 / 00-80R-14" },
   { id: "fc-ff-2", topic: "firefighting-afloat", front: "Twin-Agent Attack: Role of PKP vs. AFFF", back: "• PKP (Purple-K Powder): Rapid chemical flame knockdown.\n• AFFF: Vapor seal, cooling, and flashback protection.", ref: "NAVAIR 00-80R-14" },
-  { id: "fc-ff-3", topic: "firefighting-afloat", front: "Which two NSTM chapters are currently flagged as pending update in your local archive?", back: "• NSTM 555 Vol 1 Sec 1 (Bib: Rev 17 — Surface Ship Firefighting)\n• NSTM 634 Vol 1 (Bib: Rev 4 — Deck Coverings, General)", ref: "Jan 2027 Bib" },
-  { id: "fc-ff-4", topic: "firefighting-afloat", front: "Why should solid water streams be avoided on energized Class C electrical fires?", back: "Shock hazard to nozzlemen and equipment damage. De-energize power first and use non-conductive agents (CO2/clean agent) whenever feasible.", ref: "NSTM 555 (verify Rev 17)" },
+  { id: "fc-ff-3", topic: "firefighting-afloat", front: "What are the exact scopes for NSTM 555 and NSTM 634 on the Jan 2027 ABH E-7 bib?", back: "• NSTM 555 Vol 1, Rev 17 — Section 1 (Surface Ship Firefighting)\n• NSTM 634 Vol 1, Rev 4 — Deck Coverings, General", ref: "Jan 2027 Bib" },
+  { id: "fc-ff-4", topic: "firefighting-afloat", front: "Why should solid water streams be avoided on energized Class C electrical fires?", back: "Shock hazard to nozzlemen and equipment damage. De-energize power first and use non-conductive agents (CO2/clean agent) whenever feasible.", ref: "NSTM 555 Rev 17" },
   { id: "fc-ff-5", topic: "firefighting-afloat", front: "Primary hazard of applying direct water onto a Class D metal fire?", back: "Violent reaction at high heat releasing explosive hydrogen gas and spattering molten metal.", ref: "00-80R-14 / NSTM 555" },
 
   // Aircraft Rescue

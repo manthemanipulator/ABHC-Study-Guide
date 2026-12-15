@@ -23,8 +23,8 @@ window.ABHC_TOPICS = [
     name: "Firefighting Procedures (Afloat)",
     shortName: "Firefighting (Afloat)",
     examQuestions: 31, // ~17.7% of 175
-    description: "Afloat aircraft firefighting, AFFF/PKP/Halon/CO2 agents, NSTM 555 surface ship firefighting, and NSTM 634 deck coverings.",
-    focusTips: "Verify NSTM 555 (Rev 17) and NSTM 634 (Rev 4) details once updated PDFs are acquired."
+    description: "Afloat aircraft firefighting, AFFF/PKP/Halon/CO2 agents, NSTM 555 (Rev 17) surface ship firefighting, and NSTM 634 deck coverings.",
+    focusTips: "Focus on agents, classes of fire, boundary cooling, fixed AFFF/deluge readiness, and NSTM 555 Rev 17 Section 1 fundamentals."
   },
   {
     id: "aircraft-rescue",
@@ -202,8 +202,8 @@ window.ABHC_BIB = [
     title: "NSTM Chapter 555 — Surface Ship Firefighting",
     scope: "Volume 1, Section 1",
     topics: ["firefighting-afloat"],
-    status: "pending",
-    localNote: "Local copy is 15FEB21 — working on acquiring current Revision 17."
+    status: "current",
+    localNote: "NSTM 555 30SEP23.pdf (Volume 1, Revision 17) verified in archive."
   },
   {
     id: "nstm-634",
@@ -211,8 +211,8 @@ window.ABHC_BIB = [
     title: "NSTM Chapter 634 — Deck Coverings, General",
     scope: "Volume 1",
     topics: ["firefighting-afloat", "aircraft-handling"],
-    status: "pending",
-    localNote: "Local copy is 01JAN09 — working on acquiring current Revision 4."
+    status: "current",
+    localNote: "NSTM 634 01JAN09.pdf confirmed by leadership as current manual."
   },
   {
     id: "navseainst-4790-8d",

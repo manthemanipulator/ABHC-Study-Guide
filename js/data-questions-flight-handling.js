@@ -7,14 +7,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-7",
     topic: "flight-ops",
     level: "E-7",
-    question: "Before commencing CV/CVN fixed-wing launch operations, why is verifying the ship's relative wind-over-deck (WOD) envelope essential to flight deck leadership?",
+    question: "Before commencing CV/CVN fixed-wing launch operations, why must flight deck leadership verify the ship's relative wind-over-deck (WOD) envelope?",
     options: [
-      "It determines which color jersey the Plane Captains wear",
-      "Insufficient or out-of-limits crosswind/tailwind directly threatens catapult launch airspeed margins and arresting gear recovery stability",
-      "It only affects hangar bay lighting levels",
-      "It replaces the need for an Aircraft Handling Officer during launch"
+      "It establishes the minimum deck-edge elevator lockout speed required for concurrent weapons transfers",
+      "It sets the mandatory launch-cycle interval between successive bow and waist catapult shots",
+      "Out-of-limits crosswind or tailwind directly reduces catapult airspeed margins and recovery stability",
+      "It determines whether the arresting gear engines must be shifted from normal to emergency tension"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 00-80T-105 (Ch 3, 5)",
     rationale: "Launch and recovery envelopes depend on proper relative wind down the bow/angled deck. Out-of-limits WOD increases stall, deck-edge, and bolter/barrier risk."
   },
@@ -24,12 +24,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "On a CVN, which watch station serves as the primary nerve center for tracking aircraft spots, fuel/ordnance status, and spotting moves across both flight and hangar decks?",
     options: [
-      "Damage Control Central (DCC)",
-      "Flight Deck Control (the 'Ouija Board')",
+      "Flight Deck Control (Ouija Board)",
+      "Primary Flight Control (Pri-Fly)",
       "Combat Information Center (CIC)",
-      "Bridge Navigation Watch"
+      "Air Operations Control Center (AOCC)"
     ],
-    answer: 1,
+    answer: 0,
     ref: "NAVAIR 00-80T-105 / 00-80T-120",
     rationale: "Flight Deck Control maintains real-time visual status of every aircraft, spot, fuel/ordnance load, elevator, and downing discrepancy across the flight and hangar decks."
   },
@@ -39,12 +39,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "During LHA/LHD amphibious flight operations, what defines a 'Green Deck' condition?",
     options: [
-      "Only green-shirt personnel are authorized on the flight deck",
-      "The ship is clear, briefed, and ready to launch or recover aircraft under established wind, lighting, fire-party, and deck-status limits",
-      "All aircraft must remain chained down indefinitely",
-      "Maintenance engine turns are halted for the day"
+      "Aircraft may be respawned, fueled, and armed on deck, though launch and recovery remain suspended",
+      "Only emergency medevac or priority logistics aircraft are authorized to depart from designated spots",
+      "Ship's course is steady into the wind and recovery is authorized pending final crash-crew positioning",
+      "The ship is clear, briefed, and ready for launch or recovery within wind and fire-party limits"
     ],
-    answer: 1,
+    answer: 3,
     ref: "NAVAIR 00-80T-106 (Ch 5, 6)",
     rationale: "A Green Deck signifies Pri-Fly/Bridge/Deck Control confirm all launch or recovery prerequisites—FOD, loose gear, winds, crash crew, lighting, and comms—are met."
   },
@@ -54,10 +54,10 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "When an LHA/LHD shifts from 'Green Deck' to 'Red Deck' during an unscheduled emergency, what is the immediate supervisory expectation for flight deck crews?",
     options: [
-      "Continue launching the next aircraft without confirming with Pri-Fly",
-      "Halt unauthorized launch/recovery evolutions, hold aircraft safely, clear hazards, and await positive direction from Air Boss/Control",
-      "Leave the flight deck completely unmanned without securing loose gear",
-      "Switch off all radio nets until the emergency ends"
+      "Complete any aircraft launch already at the holdback point, then suspend further flight operations",
+      "Halt launch/recovery evolutions, hold aircraft safely, clear hazards, and await Control direction",
+      "Immediately tow all turning aircraft toward the deck edge elevators and secure electrical power",
+      "Suspend crash-crew standby on the forward deck and consolidate personnel inside the hangar bay"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-106 (Ch 5)",
@@ -69,12 +69,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "During flight operations on an LPD or ESB, which element most strongly affects helicopter landing safety compared to a full-length carrier?",
     options: [
-      "Increased number of steam catapults",
-      "Limited spot footprint, superstructure turbulence, pitching/rolling deck geometry, and tighter clearance around deck-edge/hangar obstructions",
-      "Absence of any need for visual landing aids",
-      "Unlimited parking spots along an angled deck"
+      "Compact spot footprint, superstructure air-wake, deck motion, and tight obstacle clearances",
+      "Higher arresting-wire tension tolerances combined with wider landing-area foul-line margins",
+      "Longer upwind deck run that shifts the relative wind envelope further aft of the island structure",
+      "Reduced need for Bridge-to-Control course corrections during steady-state night approaches"
     ],
-    answer: 1,
+    answer: 0,
     ref: "NAVAIR 00-80T-126 (Ch 5, 6, 10)",
     rationale: "Air-capable ships like LPDs and ESBs operate with compact spots and pronounced superstructure air-wake/deck motion, demanding strict spot-briefing and obstacle-clearance discipline."
   },
@@ -84,12 +84,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "Under Aircraft Signals NATOPS, what must a Plane Director confirm immediately before giving a pilot the 'chocks removed' or 'taxi forward' signal?",
     options: [
-      "Only that the tug driver waved from across the deck",
-      "All tie-down chains, chocks, grounding wires, and maintenance gear are clear, wing/tail clearances are safe, and the pilot has positive eye/signal contact",
-      "That the aircraft's radar is radiating on full power",
-      "That at least one sailor is standing directly in front of the intake"
+      "The Plane Captain has completed post-flight inspection paperwork and exited the catwalk area",
+      "Adjacent aircraft engines are shut down and Flight Deck Control has logged the aircraft as airborne",
+      "The incoming Plane Director has assumed taxi control and cleared the bow catapult tracks",
+      "Tie-downs, chocks, grounding wires, and gear are clear, gaps are safe, and pilot contact is set"
     ],
-    answer: 1,
+    answer: 3,
     ref: "NAVAIR 00-80T-113",
     rationale: "Positive control and verified clearance of chains, chocks, cords, and personnel prevent FOD, dragged equipment, and collisions during taxi."
   },
@@ -99,12 +99,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "Why does the ABHC closely monitor night-vision device (NVD) compatibility of flight deck lighting during night flight quarters?",
     options: [
-      "To make the deck look brighter on shipboard cameras",
-      "Excessive non-compatible white/bright light can bloom or blind pilots' NVDs, degrading depth perception and landing safety",
-      "NVDs require all Visual Landing Aids to be permanently deactivated",
-      "NVD compatibility only applies inside the mess decks"
+      "Non-compatible lighting shifts optical landing system glidepath color cues from amber to green",
+      "Excessive red deck-edge lighting prevents Bridge watchstanders from verifying relative wind speed",
+      "Bright non-compatible white light blooms pilots' NVDs, degrading landing depth perception",
+      "NVD-compatible deck lighting eliminates the need for horizon reference bars during shipboard pitch"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 00-80T-106 / VLA-GSB-8-RT",
     rationale: "Stray bright white light blooms NVDs and strips pilot situational awareness on final approach. Enforcing approved lighting modes and dimming prevents glare hazards."
   },
@@ -112,12 +112,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-14",
     topic: "flight-ops",
     level: "E-7",
-    question: "In the Aircraft Signals NATOPS manual, who is authorized to assume control of an aircraft during a hand-off between two Plane Directors?",
+    question: "In the Aircraft Signals NATOPS manual, when does control transfer during a hand-off between two Plane Directors?",
     options: [
-      "Both directors give simultaneous steering signals until the aircraft stops",
-      "Control remains with the outgoing director until the incoming director clearly signals 'affirmative/assuming control' and the pilot acknowledges",
-      "The pilot picks whichever director is closer to the nose wheel",
-      "No hand-off signal is required on crowded decks"
+      "As soon as the outgoing director drops arms to the sides, regardless of incoming director posture",
+      "When the incoming director signals 'affirmative/assuming control' and the pilot acknowledges",
+      "Once the aircraft crosses the painted spot boundary separating the two directors' assigned zones",
+      "Immediately after the Plane Captain disconnects the ICS cord and displays the wheel chocks"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-113",
@@ -127,14 +127,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-15",
     topic: "flight-ops",
     level: "E-7",
-    question: "What is the purpose of Visual Landing Aids (VLA) certification requirements on CV/CVN aircraft carriers?",
+    question: "What is the primary purpose of Visual Landing Aids (VLA) certification requirements on CV/CVN aircraft carriers?",
     options: [
-      "To standardize laundry room lighting schedules",
-      "To ensure lighting systems (e.g., deck-edge, centerline, lineup, drop lights, optical landing system interfaces) meet strict alignment, intensity, and operability standards for safe recovery",
-      "To replace arresting gear inspections",
-      "To certify shore-based commercial airports"
+      "Ensuring deck-edge, centerline, lineup, and OLS lights meet alignment and intensity standards",
+      "Verifying jet blast deflector cooling loops maintain required pressure during back-to-back launches",
+      "Calibrating arresting-gear cross-deck pendant tension indicators for night recovery operations",
+      "Confirming sound-powered phone and radio circuits meet clarity limits inside Primary Flight Control"
     ],
-    answer: 1,
+    answer: 0,
     ref: "VLA-GSB-8-RT",
     rationale: "VLA-GSB-8-RT sets certification criteria ensuring shipboard visual cues give pilots accurate lineup, glidepath, and deck-edge reference day and night."
   },
@@ -145,11 +145,11 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     question: "During recovery on a CVN, if a landing aircraft's hook misses all arresting wires and continues accelerating off the angled deck, what is that event called?",
     options: [
       "Wave-off",
-      "Bolter",
-      "Trap",
-      "Hot-pit refuel"
+      "Touch-and-go",
+      "Barricade engagement",
+      "Bolter"
     ],
-    answer: 1,
+    answer: 3,
     ref: "NAVAIR 00-80T-105",
     rationale: "A bolter occurs when the aircraft touches down but fails to engage a wire and flies off the angled deck under full power to re-enter the pattern."
   },
@@ -159,12 +159,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "When a wave-off is issued on approach, what immediate priority must flight deck supervisors enforce regarding the landing area?",
     options: [
-      "Keep the landing area foul while maintenance checks the wire",
-      "Verify the foul line remains respected and prepare for rapid clearing before the next aircraft reaches final approach",
-      "Release blue-shirt crews to walk freely across the centerline",
-      "Power down the optical landing system"
+      "Temporarily shift the foul line inward to let deck crews inspect the arresting wires sooner",
+      "Hold all aircraft on the waist catapults until the waved-off aircraft completes its downwind turn",
+      "Maintain foul-line discipline and clear the area before the next aircraft reaches final",
+      "Switch the optical landing system to emergency standby until the LSO calls for deck reset"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 00-80T-105 / 00-80T-120",
     rationale: "Maintaining strict foul-line discipline protects both deck personnel and approaching aircraft during wave-offs and tight recovery intervals."
   },
@@ -172,14 +172,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-18",
     topic: "flight-ops",
     level: "E-7",
-    question: "What is the primary hazard to personnel who stand in front of or behind an operating jet aircraft on deck during launch prep?",
+    question: "What is the primary hazard to personnel positioned forward of or aft of an operating jet aircraft on deck during launch preparation?",
     options: [
-      "Static electricity shock only",
-      "Jet intake ingestion in front and high-velocity/high-temperature jet blast aft",
-      "Minor wind chill from propwash",
-      "Loss of radio battery charge"
+      "Jet intake ingestion forward and high-velocity jet blast aft",
+      "High-frequency radar radiation forward and static discharge buildup aft",
+      "Exhaust carbon-monoxide pooling forward and acoustic hearing damage aft",
+      "Hydraulic mist exposure forward and rotor-tip vortex downwash aft"
     ],
-    answer: 1,
+    answer: 0,
     ref: "NAVAIR 00-80T-105 / 00-80T-120 / OPNAVINST 5100.19F",
     rationale: "Intakes can instantaneously ingest personnel/loose gear, while jet blast can throw sailors, damage equipment, or blow personnel overboard."
   },
@@ -187,14 +187,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-19",
     topic: "flight-ops",
     level: "E-7",
-    question: "During LPD/ESB flight quarters, what Appendix of NAVAIR 00-80T-126 is explicitly listed on the January 2027 ABH E-7 bibliography?",
+    question: "During LPD/ESB flight quarters, which Appendix of NAVAIR 00-80T-126 is explicitly listed on the January 2027 ABH E-7 bibliography?",
     options: [
-      "Appendix A",
       "Appendix G",
       "Appendix P",
-      "Appendix Z"
+      "Appendix C",
+      "Appendix K"
     ],
-    answer: 2,
+    answer: 1,
     ref: "NAVAIR 00-80T-126 (App P; Ch 5, 6, 10)",
     rationale: "Appendix P (along with Chapters 5, 6, and 10) of NAVAIR 00-80T-126 is specified on the Jan 2027 E-7 bibliography. (Appendix G is on LHA/LHD 00-80T-106.)"
   },
@@ -202,14 +202,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-20",
     topic: "flight-ops",
     level: "E-7",
-    question: "You are briefing flight deck crews prior to a high-tempo Cyclic Ops launch/recovery cycle with new sailors in the division. As ABHC, which pairing practice best manages risk?",
+    question: "You are briefing flight deck crews prior to a high-tempo Cyclic Ops cycle with newly reported sailors in the division. As ABHC, which pairing practice best manages risk?",
     options: [
-      "Group all brand-new sailors together on the busiest launch spot so they learn quickly",
-      "Pair inexperienced sailors with qualified, steady petty officers, verify spot checks, and clearly assign safety observers with stop authority",
-      "Put unqualified personnel on night watch without supervision",
-      "Eliminate pre-flight-quarters briefs to save 10 minutes"
+      "Assign all newly reported sailors to the aft deck edge where launch tempo is lower than the bow",
+      "Rotate junior sailors between catapults and arresting gear hourly without fixed spot ownership",
+      "Restrict newly reported sailors to administrative watch logs in Flight Deck Control during daytime ops",
+      "Pair junior sailors with qualified petty officers, verify spot checks, and assign stop-work observers"
     ],
-    answer: 1,
+    answer: 3,
     ref: "NAVAIR 00-80T-120 / OPNAVINST 5100.19F",
     rationale: "Pairing junior sailors with experienced leaders and clear stop-work authority maintains safety margins while developing proficiency under tempo."
   },
@@ -219,10 +219,10 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "During flight quarters, who has the authority to call an 'Emergency Stop' or 'Suspend Ops' upon observing an immediate life-safety hazard on deck?",
     options: [
-      "Only the Commanding Officer",
-      "Only the Air Boss",
+      "Only the Air Boss or Mini-Boss stationed in Primary Flight Control",
+      "Only the Aircraft Handling Officer after confirming with Flight Deck Control",
       "Any qualified deck crewmember who observes an imminent unsafe condition",
-      "Only the Aviation Safety Officer after filing paperwork"
+      "Only the Aviation Safety Officer or Division Chief on the affected deck zone"
     ],
     answer: 2,
     ref: "NAVAIR 00-80T-120 / OPNAVINST 5100.19F",
@@ -232,12 +232,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-22",
     topic: "flight-ops",
     level: "E-7",
-    question: "Why is a disciplined FOD (Foreign Object Debris) walkdown scheduled before every major flight deck launch/recovery evolution?",
+    question: "Why is a disciplined FOD (Foreign Object Debris) walkdown scheduled before every major flight deck launch and recovery evolution?",
     options: [
-      "To satisfy supply inventory counts only",
-      "To remove loose hardware, tape, safety wire, or debris that could be ingested into jet intakes or launched as high-speed projectiles",
-      "To polish the nonskid paint surface",
-      "To check sailor boot shines"
+      "To verify padeye alignment and tie-down chain stowage across all designated aircraft spots",
+      "To remove loose hardware or debris that could damage engines or become blast projectiles",
+      "To inspect deck-edge safety nets and confirm catwalk firefighting stations are fully manned",
+      "To document nonskid wear patterns and report oil spills for scheduled maintenance availability"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-105 / 00-80T-120",
@@ -249,12 +249,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "On an LHA/LHD conducting helicopter operations, what must be verified whenever an aircraft performs an in-flight refueling (HIFR) or vertical replenishment (VERTREP) near the deck?",
     options: [
-      "Only that the ship is sailing directly into the sun",
-      "Clear drop/hover zones, static-grounding discipline, briefed crew PPE, fire-party readiness, and positive Bridge–Pri-Fly–Deck coordination",
-      "All deck edge safety nets lowered flat",
-      "Passengers gathered along the deck edge for photos"
+      "Clear hover zones, static grounding, PPE, fire-party readiness, and Bridge–Control comms",
+      "All hangar bay elevators lowered to the hangar deck and aircraft fuel trucks staged on the fantail",
+      "Deck-edge safety nets rigged flat, optical landing system secured, and flight deck lighting dimmed",
+      "Secondary wind-over-deck readings taken from the bow catwalk and arresting gear placed in bypass"
     ],
-    answer: 1,
+    answer: 0,
     ref: "NAVAIR 00-80T-106 (Ch 6, 7, 9)",
     rationale: "VERTREP and HIFR introduce static electricity, suspended loads, and rotor wash hazards; tight coordination, clear zones, and grounding protect the crew."
   },
@@ -262,14 +262,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-24",
     topic: "flight-ops",
     level: "E-7",
-    question: "Under Aircraft Signals NATOPS, which illuminated wand action signals 'SLOW DOWN' versus a controlled 'TURN'?",
+    question: "Under Aircraft Signals NATOPS, how do illuminated wand signals distinguish 'SLOW DOWN' from a controlled 'TURN'?",
     options: [
-      "Waving both wands overhead rapidly signals 'engage normal speed taxi'",
-      "Standard slow-down uses downward pumping/sweeping palms or wands from waist to knees; turns hold one wand up pointing turn direction while beckoning with the other",
-      "Crossing wands overhead signals 'turn left'",
-      "Turning wands off signals 'increase thrust'"
+      "Slow-down crosses both wands overhead; turns sweep both wands steadily back and forth at shoulder height",
+      "Slow-down rotates one wand in a tight circle; turns point both wands downward toward the pivot wheel",
+      "Slow-down lowers both wands steadily to the sides; turns wave one wand overhead toward the pilot",
+      "Slow-down pumps wands downward from waist to knees; turns hold one wand up while beckoning the other"
     ],
-    answer: 1,
+    answer: 3,
     ref: "NAVAIR 00-80T-113",
     rationale: "Under Aircraft Signals NATOPS, steady downward motion slows the aircraft; holding the pivot-side arm extended/stationary while beckoning the opposite wing guides controlled turns. Crossed overhead wands mean emergency stop."
   },
@@ -277,12 +277,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-25",
     topic: "flight-ops",
     level: "E-7",
-    question: "What is the chief purpose of establishing clear sound-powered/radio circuit discipline on flight deck comms (e.g., 5MC / Hydra / radio nets)?",
+    question: "What is the primary purpose of enforcing strict sound-powered phone and radio circuit discipline on flight deck nets (e.g., 5MC / Hydra / radio circuits)?",
     options: [
-      "To encourage casual conversation during recovery",
-      "To ensure urgent safety calls, foul-line status, and Air Boss/Handler directives are heard accurately and without stepped-on transmissions",
-      "To replace all visual hand signals completely",
-      "To record music playback over the flight deck"
+      "To permit simultaneous cross-channel patching between Pri-Fly and Hangar Deck Control at all times",
+      "To keep urgent safety calls, foul-line status, and Air Boss directives clear of stepped-on traffic",
+      "To standardize watch-turnover logs for post-deployment NATOPS evaluation board reviews",
+      "To allow Plane Captains to confirm fueling quantities directly with Bridge navigation watchstanders"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-120 / 00-80T-106",
@@ -294,12 +294,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "Before allowing a visiting aircraft or unfamiliar crew to land aboard, what supervisory coordination step reduces risk most effectively?",
     options: [
-      "Wait until the aircraft is already on short final to look up its weight and rotor/wingspan",
-      "Review ship–aircraft certification/envelope compatibility, spot clearances, tie-down diagram, fuel grade, and emergency rescue info (00-80R-14-1) prior to arrival",
-      "Skip tie-downs because visiting aircraft stay on deck less than an hour",
-      "Turn off deck lighting to simplify lineup"
+      "Delegate spot assignment exclusively to the visiting squadron's maintenance control petty officer",
+      "Verify deck-edge elevator lockouts and schedule a hangar bay FOD walkdown immediately after trap",
+      "Review envelopes, spot clearances, tie-downs, fuel grade, and rescue data pre-arrival",
+      "Wait until shutdown on the assigned spot to confirm tie-down chain count and fuel-nozzle adapter fit"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 00-80T-106 / 00-80T-126 / 00-80R-14-1",
     rationale: "Proactive pre-arrival review catches spot, weight, fuel, tie-down, and rescue-access differences before the aircraft enters the landing pattern."
   },
@@ -309,12 +309,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "When operating near the ship's flight deck edge in heavy wind or rolling seas, what non-negotiable safety posture must Chiefs enforce?",
     options: [
-      "Allow sailors to sit on the catwalk safety rail during breaks",
-      "Full cranial/PPE, inflated/ready float coat verification, situational awareness of deck edges/safety nets, and strict man-overboard reporting discipline",
-      "Remove float coats when temperatures exceed 70°F",
-      "Walk backward toward the deck edge without a spotter"
+      "Full cranial/PPE, verified float coat, edge/net awareness, and man-overboard discipline",
+      "Standard safety harness tied directly to aircraft padeyes whenever seas exceed moderate pitch limits",
+      "Buddy-system positioning inside the painted foul line with cranial straps left unfastened for hearing",
+      "Mandatory float coat removal in low-wind conditions to improve mobility near catwalk ladders"
     ],
-    answer: 1,
+    answer: 0,
     ref: "OPNAVINST 5100.19F / NAVAIR 00-80T-120",
     rationale: "Deck-edge hazards multiply in wind and jet blast. Proper PPE (cranial, goggles, hearing protection, float coat, steel-toe boots) and zero complacency save lives."
   },
@@ -324,12 +324,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "What operational condition describes an aircraft that must land immediately on a CV/CVN using the emergency barricade?",
     options: [
-      "Routine proficiency day landing",
-      "An aircraft unable to arrest normally (e.g., damaged/missing tailhook or landing gear) where controlled barricade engagement is the safest recovery option",
-      "Scheduled cargo transfer",
-      "Normal night touch-and-go"
+      "An aircraft performing a scheduled night carrier-qualification touch-and-go evolution",
+      "A fixed-wing aircraft executing a standard single-engine precautionary approach with intact hook",
+      "An aircraft returning from a mission with residual fuel above normal maximum trap weight limits",
+      "An aircraft unable to arrest normally due to damaged hook or gear where barricade is safest"
     ],
-    answer: 1,
+    answer: 3,
     ref: "NAVAIR 00-80T-105 / 00-80T-120",
     rationale: "Rigging the barricade is a high-coordination emergency evolution used when an aircraft cannot safely trap on the standard arresting wires or divert ashore."
   },
@@ -339,10 +339,10 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "During hot-refueling operations afloat (aircraft turning while taking fuel), what supervisory controls are critical?",
     options: [
-      "Keep all firefighting gear stowed in the hangar bay",
-      "Verify positive grounding/bonding, leak checks, active fire-party/nozzle coverage, clear exit path, and minimal essential personnel around the aircraft",
-      "Allow smoking in the adjacent catwalk",
-      "Skip communication with Pri-Fly/Control"
+      "Securing shipboard grounding reels and positioning extra support carts upwind of the refueling nozzle",
+      "Positive grounding/bonding, leak checks, active fire-party coverage, exit path, and minimal crew",
+      "Shifting the aircraft to battery power only while maintaining normal launch-crew staffing around intakes",
+      "Suspending Pri-Fly radio monitoring during fuel transfer to eliminate static spark hazards on deck"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-106 / 00-80T-120",
@@ -352,14 +352,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-30",
     topic: "flight-ops",
     level: "E-7",
-    question: "When checking crew readiness prior to extending flight quarters past normal watch length, what human-factor risk must an E-7 actively manage?",
+    question: "When extending flight quarters past normal watch length, what human-factor risk must an E-7 actively manage?",
     options: [
-      "Crew fatigue, dehydration, heat/cold stress, and task saturation — rotate watches, hydrate, and brief critical steps deliberately",
-      "Assuming experienced sailors never get tired",
-      "Doubling multitasking demands during the final launch",
-      "Skipping meal reliefs to finish faster"
+      "Over-reliance on automated catapult logs instead of manual verification in Flight Deck Control",
+      "Excessive cross-training between blue-shirt and yellow-shirt watchstations during low-tempo periods",
+      "Crew fatigue, dehydration, thermal stress, and task saturation requiring rotation and deliberate briefs",
+      "Early turnover of spot supervision from senior petty officers to incoming relief watches before recovery"
     ],
-    answer: 0,
+    answer: 2,
     ref: "OPNAVINST 5100.19F / NAVAIR 00-80T-120",
     rationale: "Fatigue and thermal stress degrade reaction time and judgment, driving human-error mishaps late in long evolutions. Chief-level watch management prevents complacency."
   },
@@ -367,12 +367,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-31",
     topic: "flight-ops",
     level: "E-7",
-    question: "Which two NATOPS chapters/appendices pair together to govern CV/CVN versus LHA/LHD flight operations on the January 2027 bib?",
+    question: "Which two NATOPS references pair together to govern CV/CVN versus LHA/LHD flight operations on the January 2027 bibliography?",
     options: [
       "00-80T-105 (CV: Ch 3, 5, 7, 8) and 00-80T-106 (LHA/LHD: App G; Ch 2, 5, 6, 7, 9, 11)",
-      "00-80R-14 and 00-80R-19",
-      "51-50AAA-2 and 51-5-31",
-      "17-1-537 and 19-1-163"
+      "00-80R-14 (Crash/Fire/Rescue) and 00-80R-19 (Ashore Firefighting Procedures)",
+      "00-80T-126 (Air-Capable Ships) and 00-80T-113 (Aircraft Signals Manual)",
+      "17-1-537 (Aircraft Securing) and 19-1-163 (A/S32A-49 Tow Tractor Manual)"
     ],
     answer: 0,
     ref: "Jan 2027 ABH E-7 Bibliography",
@@ -384,12 +384,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-7",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "When checking tie-down chains on a parked aircraft, why should chains be rigged with symmetrical opposing angles rather than all pulling in one direction?",
+    question: "When checking tie-down chains on a parked aircraft, why should chains be rigged with symmetrical opposing angles rather than pulling in one direction?",
     options: [
-      "To make them look neater for inspections",
-      "To resist pitch, roll, yaw, and sliding forces equally as the ship moves in multiple axes",
-      "To reduce the total number of chains needed to one",
-      "Because deck padeyes only accept chains pointing forward"
+      "To concentrate structural loading onto the forward nose-gear steering collar during heavy wind",
+      "To resist pitch, roll, yaw, and sliding forces equally as the ship moves across multiple axes",
+      "To allow quick-release mechanisms to disengage simultaneously during emergency respot evolutions",
+      "To prevent chain tensioners from binding against the main wheel chocks during deck washdowns"
     ],
     answer: 1,
     ref: "NAVAIR 17-1-537 (WP 005 00–009 00)",
@@ -399,14 +399,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-8",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "What visual sign on a shipboard tie-down chain assembly (TD-1A/B style) indicates an immediate need to pull it from service during inspection?",
+    question: "Which inspection finding on a shipboard tie-down chain assembly (TD-1A/B style) requires pulling it from service immediately?",
     options: [
-      "Light dust on the painted body",
-      "Cracks, bent/deformed hooks, broken/missing locking latches, stretched links, or inoperable tensioning mechanism",
-      "Normal stenciled ID markings",
-      "Clean lubrication film on moving threads"
+      "Minor surface scuffing on the painted tensioner barrel with all markings still legible",
+      "Residual dry-film lubricant around the turnbuckle threads after routine deck washdown",
+      "Slight discoloration on the outer link shoulders from prolonged salt-spray exposure",
+      "Cracks, bent hooks, missing locking latches, stretched links, or inoperable tensioners"
     ],
-    answer: 1,
+    answer: 3,
     ref: "NAVAIR 17-1-537",
     rationale: "Any structural deformation, crack, damaged latch, or faulty tensioner compromises load rating. Pull, tag defective, and replace immediately."
   },
@@ -416,12 +416,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "During aircraft elevator operations on a CVN or LHA/LHD, what must be verified before the elevator platform begins moving vertically?",
     options: [
-      "Only that the deck edge strobe is off",
-      "Aircraft fully clear of elevator seams/coaming, properly chocked & chained, stanchions/nets positioned, personnel clear of pinch/shear points, and positive comms between Elevator Operator and Deck Control",
-      "That one wheel overhangs the edge to balance weight",
-      "Towing tractor left hooked up with engine idling on a moving elevator"
+      "Aircraft clear of seams, chocked/chained, stanchions set, crew clear of shear points, comms positive",
+      "Aircraft wings spread to verify clearance, chocks stowed, and elevator operator shifted to local mode",
+      "Tow tractor coupled in neutral gear, safety chains removed, and Hangar Control notified post-motion",
+      "Fire-lane stanchions stowed flat, tie-downs slackened slightly, and deck-edge strobe turned off"
     ],
-    answer: 1,
+    answer: 0,
     ref: "NAVAIR 00-80T-120 / 00-80T-106",
     rationale: "Deck-edge elevators present extreme fall, crush, and aircraft-damage hazards. Complete clearance, tie-downs, stanchions, and positive comms are mandatory before motion."
   },
@@ -429,14 +429,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-10",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "Why must a towed aircraft ALWAYS have a qualified brake rider seated in the cockpit during shipboard towing moves (unless an approved unmanned procedure applies)?",
+    question: "Why must a towed aircraft have a qualified brake rider seated in the cockpit during shipboard towing moves (unless an approved unmanned procedure applies)?",
     options: [
-      "To operate the cockpit stereo",
-      "To apply emergency braking immediately if the tow bar shears, disconnects, or the director calls an emergency stop",
-      "To steer the tow tractor from inside the aircraft",
-      "To waive the need for wing walkers"
+      "To maintain hydraulic steering pressure and counter-steer the nose gear during tight hangar turns",
+      "To relay continuous deck-clearance measurements to the tractor driver over the aircraft radio net",
+      "To apply emergency braking if the tow bar shears, disconnects, or an emergency stop is called",
+      "To energize the auxiliary power unit and verify landing-gear strut extension while in motion"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 00-80T-120 / 00-80T-96",
     rationale: "If a tow bar fails on a pitching deck, a runaway aircraft can cause catastrophic injury and damage. The brake rider provides immediate independent stopping capability."
   },
@@ -444,12 +444,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-11",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "What is the role of the whistle carried by wing walkers and tail walkers during aircraft towing?",
+    question: "What is the primary purpose of the whistle carried by wing walkers and tail walkers during aircraft towing evolutions?",
     options: [
-      "To cheer on the tractor driver for fast moves",
-      "To deliver an instant audible stop warning if clearance decreases or a hazard enters the path — noise overrides hand signals",
-      "To signal break time in the hangar bay",
-      "To test aircraft hearing protection"
+      "To signal the tractor driver to begin creeping forward after chocks and chains are cleared",
+      "To give an instant audible stop warning when clearance drops or a hazard enters the path",
+      "To notify the brake rider to release parking brakes before the director drops both arms",
+      "To alert adjacent hangar bay crews that a routine wing-fold evolution is about to commence"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-120 / 00-80T-96",
@@ -461,12 +461,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "Before connecting a tow bar to an aircraft nose gear, what critical precaution protects the steering mechanism?",
     options: [
-      "Tow past the aircraft's nosewheel steering limit angle to make sharper turns",
-      "Confirm steering bypass pin/scissor disconnect is set as required by the aircraft manual so hydraulic steering stops are not damaged",
-      "Use any bent tow bar lying nearby",
-      "Force the tow bar onto the fitting with a sledgehammer"
+      "Engage the hydraulic steering lock fully forward before attaching the tow bar lunette ring",
+      "Verify the brake rider holds maximum toe-brake pressure while turning the nosewheel past stops",
+      "Set nosewheel steering to full manual mode and exceed placard turn limits only in low gear",
+      "Confirm the steering bypass pin or scissor disconnect is properly set per the aircraft manual"
     ],
-    answer: 1,
+    answer: 3,
     ref: "NAVAIR 00-80T-120 / 00-80T-96",
     rationale: "Bypassing steering limits or towing with the wrong pin configuration shears nose-gear steering stops, grounding the aircraft."
   },
@@ -474,14 +474,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-13",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "When spotting aircraft in the hangar bay, why must Chiefs maintain strict adherence to fire-lane, sprinkler-boundary, and egress-route clearances?",
+    question: "When spotting aircraft in the hangar bay, why must Chiefs enforce strict adherence to fire-lane, sprinkler-boundary, and egress-route clearances?",
     options: [
-      "Purely for visual symmetry during Admiral visits",
-      "To allow rapid firefighting hose/AFFF team access, unobstructed emergency egress, and full deluge/foam coverage if a fire erupts",
-      "To maximize empty space for recreational gear",
-      "Because hangar bay doors only open when aircraft face aft"
+      "To preserve hose/AFFF team access, unobstructed emergency egress, and full deluge coverage",
+      "To maintain balanced deck loading across the structural frames above the weapons magazines",
+      "To ensure tow-tractor turning radii allow single-pass entry directly from the starboard elevators",
+      "To prevent static electricity transfer between grounded aircraft and overhead foam piping"
     ],
-    answer: 1,
+    answer: 0,
     ref: "NAVAIR 00-80T-120 / 00-80R-14",
     rationale: "Blocked hangar fire lanes delay rescue and hose teams and restrict escape paths in low-visibility smoke."
   },
@@ -491,12 +491,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "What does the phrase 'chocks in, chains on' reinforce during aircraft spotting and post-recovery shutdown?",
     options: [
-      "An optional courtesy during calm harbor days",
-      "Mandatory immediate mechanical restraint once an aircraft halts so deck motion, jet blast, or brake bleed-off cannot cause unintended rolling",
-      "Leaving chocks off until the next morning",
-      "Using only chains on the tailhook"
+      "Stowing wheel chocks on the tractor bumper immediately after temporary initial chains are installed",
+      "Applying parking brakes first and deferring initial tie-downs until after maintenance sign-off",
+      "Immediate mechanical restraint once halted so motion, blast, or brake bleed cannot cause rolling",
+      "Rigging heavy-weather tie-down counts on every aircraft regardless of current sea-state conditions"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 17-1-537 / 00-80T-120",
     rationale: "Hydraulic brake pressure bleeds off and ships roll unexpectedly. Immediate chocking and minimum initial chains secure the aircraft positively."
   },
@@ -504,12 +504,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-15",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "During aircraft jacking or maintenance moves inside the hangar bay, why is removing or verifying loose support equipment (SE) around adjacent aircraft important?",
+    question: "During aircraft jacking or maintenance moves in the hangar bay, why must loose support equipment (SE) near adjacent aircraft be verified and secured?",
     options: [
-      "Loose SE prevents aircraft tires from rolling",
-      "Unchocked carts/stands can slide during ship rolls into parked aircraft, fuel lines, or personnel — creating both damage and FOD hazards",
-      "SE must always remain plugged in across fire lanes",
-      "Only red-shirt crews worry about SE placement"
+      "Unsecured SE blocks overhead sprinkler coverage even when positioned outside painted fire lanes",
+      "Unchocked carts can slide in ship rolls into aircraft, fuel lines, or crew, causing damage or FOD",
+      "Loose SE prevents aircraft grounding cables from equalizing static potential across the steel deck",
+      "Adjacent carts interfere with nosewheel steering bypass pins during low-speed repositioning"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-96 (WP 005 00)",
@@ -519,14 +519,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-16",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "Which jersey color identifies Aviation Fuels personnel ('Grapes') responsible for aircraft fueling/defueling afloat?",
+    question: "Which jersey color identifies Aviation Fuels personnel ('Grapes') responsible for aircraft fueling and defueling afloat?",
     options: [
       "Brown",
-      "Purple",
       "Green",
-      "White"
+      "Red",
+      "Purple"
     ],
-    answer: 1,
+    answer: 3,
     ref: "NAVAIR 00-80T-120 / NAVEDTRA 14353A",
     rationale: "Purple jerseys identify aviation fuels personnel; Brown is Plane Captains/Line; Green is catapult/AG/maintenance/hook runners; White is safety/medical/QA/final checkers."
   },
@@ -534,14 +534,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-17",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "Why should a shipboard tow tractor operator NEVER jump-start or bypass a malfunctioning safety interlock (such as a neutral-start or parking-brake switch)?",
+    question: "Why must a shipboard tow tractor operator NEVER jump-start or bypass a malfunctioning safety interlock (such as a neutral-start or parking-brake switch)?",
     options: [
-      "Bypassing interlocks risks sudden uncontrolled movement, crushing injuries, and aircraft collisions on crowded decks",
-      "Safety interlocks are only needed ashore",
-      "Bypassing is acceptable during night watches",
-      "Interlocks exist only to drain battery power"
+      "Bypassing interlocks overloads the tractor alternator and voids shipboard battery charging logs",
+      "It prevents the tractor from coupling properly to heavy-weather nose-gear tow bar fittings",
+      "It risks sudden uncontrolled movement, crushing injuries, and aircraft collisions on crowded decks",
+      "Interlock bypasses invalidate the tractor's ballast certification during wet-deck towing moves"
     ],
-    answer: 0,
+    answer: 2,
     ref: "NAVAIR 00-80T-96 (WP 005 00)",
     rationale: "Defective SE with bypassed safety features must be tagged out of service immediately and reported through proper maintenance channels."
   },
@@ -549,14 +549,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-18",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "When transitioning a shipboard aircraft from 'Initial Tie-Down' to 'Permanent' or 'Heavy Weather Tie-Down', what should the Hangar/Flight Deck Chief physically spot-check?",
+    question: "When transitioning a shipboard aircraft from 'Initial' to 'Permanent' or 'Heavy Weather Tie-Down', what must the Deck Chief physically spot-check?",
     options: [
-      "Trust verbal 'all good' reports from the hallway",
-      "Spot-check actual aircraft securing points, total chain counts, quick-release orientation/tension, opposing angles, chocks, and flight-control locks",
-      "Count only the empty chain bins",
-      "Verify only the nose wheel chock"
+      "Securing points, chain counts, quick-release orientation, tension, opposing angles, chocks, locks",
+      "Only the logbook entry confirming the Plane Captain completed post-flight fueling coordination",
+      "Primary nose-wheel chock alignment and the number of spare chains stowed in the nearest bin",
+      "Radio confirmation from Flight Deck Control that heavy-weather watch stations are fully staffed"
     ],
-    answer: 1,
+    answer: 0,
     ref: "NAVAIR 17-1-537",
     rationale: "Deck Chiefs verify on-deck reality ('inspect what you expect') because missed chains or wrong tie-down points lead to catastrophic shifting in heavy seas."
   },
@@ -564,12 +564,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-19",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "What is a major risk when two sailors walk/work between a moving aircraft nosewheel and a parked tow tractor?",
+    question: "What is the primary hazard when crewmembers step or linger between a moving aircraft nosewheel and a coupled tow tractor?",
     options: [
-      "Radio interference",
-      "Severe pinch/crush hazard if the tractor surges, rolls, or the aircraft brakes release unexpectedly",
-      "Paint scuffing on the tow bar",
-      "Minor ear ringing"
+      "Static electrical arc discharge between the nose-gear strut and tractor grounding strap",
+      "Severe pinch or crush injury if the tractor surges, rolls, or aircraft brakes release",
+      "Unintended disengagement of the steering bypass pin during low-speed straight towing",
+      "Loss of visual line-of-sight between the brake rider and the starboard wing walker"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-96 / 00-80T-120",
@@ -581,12 +581,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "What is the purpose of grounding (static bonding) an aircraft when parked for fueling or defueling?",
     options: [
-      "To charge the aircraft battery faster",
-      "To equalize electrical potential between aircraft, fueling gear, and deck/ground so static sparks cannot ignite fuel vapors",
-      "To lock the landing gear in place",
-      "To test shipboard radar emissions"
+      "To stabilize aircraft avionics bus voltage while external electrical carts remain connected",
+      "To discharge residual hydraulic pressure before removing the refueling adapter dust cap",
+      "To verify electrical continuity across the main landing-gear weight-on-wheels switches",
+      "To equalize electrical potential so static sparks cannot ignite flammable fuel vapors"
     ],
-    answer: 1,
+    answer: 3,
     ref: "NAVAIR 00-80T-120 / OPNAVINST 5100.19F",
     rationale: "Fuel flowing through hoses generates static charge. Bonding/grounding dissipates potential safely before opening fuel caps or coupling nozzles."
   },
@@ -594,14 +594,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-21",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "During tight hangar deck moves around folded-wing aircraft and weapons elevators, what should a Director do if a wing walker disappears from sight?",
+    question: "During tight hangar deck moves around folded-wing aircraft and weapons elevators, what must a Director do if a wing walker disappears from sight?",
     options: [
-      "Keep rolling slowly until the walker reappears",
       "Stop the move immediately until visual or positive radio contact is re-established",
-      "Speed up to clear the blind spot quickly",
-      "Assume the path is still clear from 2 minutes ago"
+      "Continue rolling at dead-slow speed while instructing the tail walker to check both sides",
+      "Signal the tractor driver to hold steady brakes until the brake rider confirms clearance",
+      "Have the opposite wing walker take over the blind side until the missing walker returns"
     ],
-    answer: 1,
+    answer: 0,
     ref: "NAVAIR 00-80T-120 / 00-80T-96",
     rationale: "Lost sightline with any safety walker is an automatic STOP condition—never guess clearances around expensive, fragile airframes."
   },
@@ -611,12 +611,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "Why does `NAVAIR 17-1-537` appear on every ABH E-7 bibliography alongside `NAVAIR 00-80T-120`?",
     options: [
-      "It governs crew advancement exam grading",
-      "It is the authoritative technical manual for aircraft securing/handling procedures and restraining devices (chains, tiedowns, chocks, components)",
-      "It sets ashore runway lighting patterns",
-      "It covers shipboard correspondence formatting"
+      "It defines the operational procedures for A/S32A-49 shipboard tow tractors and ballast plates",
+      "It establishes visual landing aids alignment and certification standards for carrier decks",
+      "It is the technical manual for aircraft securing procedures and approved restraining devices",
+      "It sets shipboard crash, firefighting, and structural rescue response standards for aircraft"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 17-1-537 (WP 005 00, 006 00, 007 00, 009 00)",
     rationale: "17-1-537 specifies exact approved restraining devices, inspection criteria, and securing techniques to keep aircraft safe afloat and ashore."
   },
@@ -626,10 +626,10 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "During a hangar bay spotting move, you notice hydraulic fluid leaking beneath the main landing gear of the aircraft being repositioned. What is the correct Chief-level action?",
     options: [
-      "Ignore it and finish parking before reporting",
-      "Stop movement as safe, notify Flight Deck/Hangar Control & Squadron Maintenance, contain the spill to prevent slip/fire hazard, and verify FOD/safety clearance",
-      "Spray seawater over the hangar bay deck to dilute the fluid",
-      "Wipe it up with bare hands and discard rags in regular trash"
+      "Finish spotting the aircraft into its assigned lane first, then submit a routine maintenance chit",
+      "Stop movement safely, notify Control/Maintenance, contain spill, and verify clearance",
+      "Flush the affected deck section with seawater hose lines to prevent slip hazards during towing",
+      "Direct the brake rider to pump toe brakes repeatedly to confirm whether system pressure holds"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-120 / OPNAVINST 5100.19F",
@@ -641,12 +641,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "When positioning chocks against an aircraft main wheel, how should the chocks be placed for maximum holding power?",
     options: [
-      "Tightly fore and aft against the tire tread perpendicular to the direction of roll (never sideways)",
-      "Six inches away from the tire so the wheel can get a running start",
-      "Only behind the right tire",
-      "On top of the tie-down chain hook"
+      "Angled slightly outward from the tire sidewall to accommodate lateral rolling in heavy seas",
+      "Centered beneath the wheel hub on the inboard side only to avoid interfering with tie-downs",
+      "Spaced roughly two inches off the tread so tire expansion will not bind the chock line",
+      "Snug fore and aft against the tire tread perpendicular to the direction of roll"
     ],
-    answer: 0,
+    answer: 3,
     ref: "NAVAIR 17-1-537",
     rationale: "Snug fore-and-aft placement prevents initial momentum from building before the tire climbs or pushes the chock."
   },
@@ -656,10 +656,10 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "Which jersey color identifies Plane Captains / Air Wing Line personnel responsible for pre-flight checks and aircraft servicing coordination?",
     options: [
-      "Yellow",
-      "Red",
+      "Green",
+      "Purple",
       "Brown",
-      "Purple"
+      "White"
     ],
     answer: 2,
     ref: "NAVAIR 00-80T-120 / NAVEDTRA 14353A",
@@ -671,12 +671,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "What is the purpose of a ballast plate (such as the GSU-383/E referenced alongside the A/S32A-49 tow tractor in NAVAIR 19-1-163)?",
     options: [
-      "To reflect radar signals off the bow",
-      "To provide proper vehicle traction and gross weight balance when towing heavy aircraft on wet or oily ship decks",
-      "To serve as an emergency aircraft landing ramp",
-      "To store extra tie-down chains inside the cab"
+      "Providing required traction and weight balance when towing heavy aircraft on slick decks",
+      "Reinforcing the front pintle mount to prevent nose-gear tow bar shear during sharp turns",
+      "Balancing hydraulic steering pressure between forward and reverse towing gear ranges",
+      "Protecting the tractor battery compartment from jet blast heat during flight deck staging"
     ],
-    answer: 1,
+    answer: 0,
     ref: "NAVAIR 19-1-163 (WP 003 00 — verify once manual obtained)",
     rationale: "Adequate tractor ballast prevents wheelspin, sliding, and jackknifing when towing heavy aircraft on slick steel decks. Verify exact specs once 19-1-163 is obtained."
   },
@@ -686,10 +686,10 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "Before towing an aircraft across flight deck catapult tracks, arresting gear cables, or elevator gaps, what operational rule should the director apply?",
     options: [
-      "Stop the aircraft with its main wheel resting directly on top of a wet wire",
-      "Cross smoothly at controlled speed and angle per deck NATOPS, ensuring cables/shuttles are safe/retracted and never parking on top of active tracks or wires",
-      "Accelerate sharply to jump over the shuttle",
-      "Allow deck hands to lift the wire manually while towing"
+      "Tow slowly straight along the wire centerline so main wheels straddle the cross-deck pendant",
+      "Cross smoothly at controlled speed with cables/shuttles safe, never parking on tracks or wires",
+      "Increase tow speed briefly while approaching gaps to reduce shock loading on the nose gear",
+      "Keep aircraft parking brakes partially dragged to prevent momentum over wet arresting wires"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-120",
@@ -699,14 +699,14 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-28",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "When checking hangar bay crane/hoist rigging used for SE or aircraft support tasks, who is authorized to operate shipboard weight-handling equipment?",
+    question: "When checking hangar bay crane or hoist rigging used for SE or aircraft support tasks, who is authorized to operate shipboard weight-handling equipment?",
     options: [
-      "Any sailor available on the mess decks",
-      "Only properly qualified, licensed, and briefed operators working under a designated rigger/signalman",
-      "Only visitors observing the move",
-      "Unlicensed personnel if a petty officer watches from across the bay"
+      "Any petty officer holding a basic flight deck taxi director or tractor driver qualification",
+      "The Division Leading Petty Officer whenever the primary licensed operator is on watch relief",
+      "Any division crewmember who has completed the annual hangar bay safety indoctrination brief",
+      "Only qualified, licensed, briefed operators working under a designated rigger or signalman"
     ],
-    answer: 1,
+    answer: 3,
     ref: "NAVAIR 00-80T-96 / OPNAVINST 5100.19F",
     rationale: "Weight-handling qualification and pre-use inspections prevent dropped loads, rigging failures, and severe crushing casualties."
   },
@@ -714,12 +714,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-29",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "Why should aircraft wings or rotor blades be folded/secured according to the approved aircraft manual before lowering on a shipboard elevator?",
+    question: "Why should aircraft wings or rotor blades be folded and secured per the aircraft manual before lowering on a shipboard elevator?",
     options: [
-      "To clear narrow hangar bay doors, overhead piping/sprinklers, and elevator shaft boundaries safely",
-      "To increase wind drag while going down",
-      "To hide markings from Pri-Fly",
-      "Folding blades is optional during tight hangar moves"
+      "To clear narrow hangar bay doors, overhead piping/sprinklers, and elevator shaft boundaries",
+      "To shift the aircraft center of gravity forward away from the deck-edge stanchion assemblies",
+      "To reduce structural loading on the tie-down chains during vertical platform acceleration",
+      "To align the nose-gear steering collar with the hangar bay fire-lane guide markings below"
     ],
     answer: 0,
     ref: "NAVAIR 00-80T-120 / 00-80T-106",
@@ -731,12 +731,12 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     level: "E-7",
     question: "As Hangar Deck Chief, how do you enforce tool and rag accountability around aircraft being handled or serviced?",
     options: [
-      "Check toolboxes once per deployment",
-      "Require continuous Tool Control Program (TCP) accountability before/after tasks and immediate stop-and-search if any tool, pin, or fastener is missing",
-      "Leave extra sockets on aircraft tires so they are easy to reach",
-      "Discard missing-tool reports silently"
+      "Conduct formal toolbox audits weekly and document missing items during end-of-month closeout",
+      "Restrict open toolboxes to painted fire lanes outside the wingtip shadow of parked aircraft",
+      "Require continuous TCP accountability before/after tasks with stop-and-search for missing items",
+      "Delegate missing-tool searches to squadron quality assurance representatives after the move"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 00-80T-120 / NAVEDTRA 14353A",
     rationale: "A single missing wrench or pin can cause catastrophic FOD or jammed flight controls. Chiefs enforce strict, blame-free immediate reporting of missing tools."
   }

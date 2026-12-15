@@ -26,14 +26,13 @@ window.ABHC_CHEATSHEETS = [
   {
     topic: "firefighting-afloat",
     title: "Firefighting Procedures (Afloat) — Classes & Agents",
-    pubs: "00-80R-14 · NSTM 555 (pending Rev 17) · NSTM 634 (pending Rev 4)",
-    pendingRev: true,
+    pubs: "00-80R-14 · NSTM 555 Rev 17 (Vol 1 Sec 1) · NSTM 634 Rev 4",
     bullets: [
       "<strong>Class A (Ordinary Combustibles):</strong> Water cools below ignition point; overhaul thoroughly to prevent reflash.",
       "<strong>Class B (Flammable Liquids/Fuels):</strong> AFFF creates vapor-sealing aqueous film + cooling. Twin-agent pairing: <strong>PKP</strong> for rapid flame knockdown + <strong>AFFF</strong> for blanket/cooling/reflash prevention.",
       "<strong>Class C (Energized Electrical):</strong> De-energize power whenever feasible. Use non-conductive agents (CO2/clean agent) first; PKP is corrosive/visibility-limiting.",
       "<strong>Class D (Combustible Metals):</strong> Never blast directly with straight-stream water (hydrogen explosion hazard). Follow Class D agent/cooling protocols.",
-      "<strong>Deck Coverings (NSTM 634):</strong> Nonskid condition impacts aircraft traction, FOD, and fire safety. Re-verify NSTM 555 Rev 17 & NSTM 634 Rev 4 once obtained."
+      "<strong>Deck Coverings (NSTM 634):</strong> Nonskid condition impacts aircraft traction, FOD, and fire safety. Both NSTM 555 Rev 17 and NSTM 634 Rev 4 are verified current."
     ]
   },
   {

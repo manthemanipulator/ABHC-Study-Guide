@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const APP_VERSION = "2026.12.12.4";
+  const APP_VERSION = "2026.12.14";
   const STORAGE_KEY = "abhc_e7_study_guide_v1";
   const TOPICS = window.ABHC_TOPICS || [];
   const BIB = window.ABHC_BIB || [];
@@ -217,8 +217,7 @@
         <div>⚠</div>
         <div>
           <strong>Manual Status Alert:</strong>
-          <strong>${pendingCount} pending update${pendingCount === 1 ? "" : "s"}</strong> (NSTM 555 Rev 17 &amp; NSTM 634 Rev 4) and
-          <strong>${missingCount} missing from local archive</strong> (NAVAIR 19-1-163 &amp; 51-5-31).
+          ${pendingCount > 0 ? `<strong>${pendingCount} pending update${pendingCount === 1 ? "" : "s"}</strong> and ` : ""}<strong>${missingCount} missing from local archive</strong> (NAVAIR 19-1-163 &amp; 51-5-31).
           <a href="#" data-go="bib">Open Bib Tracker →</a>
         </div>
       </div>
@@ -374,7 +373,15 @@
     if (quiz.count !== "all") {
       candidates = candidates.slice(0, Number(quiz.count));
     }
-    return candidates;
+    // Shuffle option order per question so answer positions cannot be memorized
+    return candidates.map(q => {
+      const idxs = shuffle([0, 1, 2, 3]);
+      return {
+        ...q,
+        options: idxs.map(i => q.options[i]),
+        answer: idxs.indexOf(q.answer)
+      };
+    });
   }
 
   function startQuiz() {

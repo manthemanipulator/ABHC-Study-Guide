@@ -1,5 +1,5 @@
-// Unofficial E-7 (ABHC) Practice Question Bank — 42 Original Questions (6 per exam topic)
-// Focus: Chief-level supervisory judgment, safety, coordination, and bib-aligned fundamentals.
+// Unofficial E-7 (ABHC) Practice Question Bank — 44 Original Questions (Core Set)
+// Realistic Navy E-7 exam phrasing: closely worded, balanced-length, plausible distractors.
 // No CUI or verbatim restricted text is included. Always verify specifics in official Navy manuals.
 
 window.ABHC_QUESTIONS = [
@@ -8,67 +8,67 @@ window.ABHC_QUESTIONS = [
     id: "fo-1",
     topic: "flight-ops",
     level: "E-7",
-    question: "During CVN flight quarters, who has overall authority for flight deck operations and aircraft movement, and which watch station coordinates spotting and movement directly under them?",
+    question: "During CVN flight quarters, which pair correctly identifies the watch station with overall authority for flight operations and the station that directs aircraft spotting and deck movement?",
     options: [
-      "Air Boss has overall authority; the Aircraft Handling Officer (Handler) directs spotting and movement from Flight Deck Control",
-      "Handler has overall authority; the Mini-Boss directs spotting and movement from Pri-Fly",
-      "Safety Officer has overall authority; the Hangar Deck Officer directs spotting and movement from Hangar Deck Control",
-      "Catapult Officer has overall authority; the Flight Deck Coordinator directs spotting and movement from the island"
+      "Air Boss (Pri-Fly); Aircraft Handling Officer (Flight Deck Control)",
+      "Aircraft Handling Officer (Flight Deck Control); Mini-Boss (Pri-Fly)",
+      "Air Boss (Pri-Fly); Flight Deck Officer (Flight Deck Control)",
+      "Catapult Officer (Pri-Fly); Hangar Deck Officer (Hangar Control)"
     ],
     answer: 0,
     ref: "NAVAIR 00-80T-105 / 00-80T-120",
-    rationale: "The Air Officer (Air Boss) in Pri-Fly exercises overall supervision of flight operations, while the Aircraft Handling Officer (Handler) in Flight Deck Control coordinates spotting, movement, and deck status."
+    rationale: "The Air Officer (Air Boss) in Pri-Fly exercises overall supervision of flight operations, while the Aircraft Handling Officer (Handler) in Flight Deck Control directs spotting, movement, and deck status."
   },
   {
     id: "fo-2",
     topic: "flight-ops",
     level: "E-7",
-    question: "As Flight Deck Chief on an LHA/LHD preparing for night helicopter operations, what should you verify first before clearing the deck as green for launch/recovery?",
+    question: "Prior to setting a Green Deck for night helicopter operations on an LHA/LHD, which combination of verifications is required by flight deck leadership?",
     options: [
-      "Only that all flight deck crew wear white jerseys",
-      "That Visual Landing Aids (VLA) are operable, FOD walkdown is complete, loose gear is secured, and all spot assignments/comms are briefed",
-      "That hangar bay sprinkler testing is scheduled during the evolution",
-      "That only the starboard catwalk fire hose is pressurized"
+      "VLA operability, FOD clearance, loose-gear security, and briefed comms",
+      "Daylight strobe alignment, deck washdown, chock count, and hangar doors",
+      "Elevator lowering, towing bar staging, fuel sampling, and watch rotation",
+      "Crash crane positioning, barrier tension check, pax manifest, and log entry"
     ],
-    answer: 1,
+    answer: 0,
     ref: "NAVAIR 00-80T-106 (Ch 5–7, App G)",
-    rationale: "Before turning a green deck at night, the Chief must verify VLA status, FOD clearance, securing of loose gear/SE, fire party readiness, and briefed communications across Pri-Fly, Control, and deck personnel."
+    rationale: "Before turning a Green Deck at night, leadership verifies VLA status, FOD walkdown completion, loose gear/SE security, fire-party readiness, and briefed comms across Pri-Fly, Control, and deck crews."
   },
   {
     id: "fo-3",
     topic: "flight-ops",
     level: "E-7",
-    question: "On a CV/CVN, which publication governs Visual Landing Aids (VLA) certification requirements for flight operations?",
+    question: "Which publication establishes Visual Landing Aids (VLA) certification requirements for flight operations on CV and CVN aircraft carriers?",
     options: [
       "NAVAIR 51-50AAA-2",
       "NAVAIR 00-80T-113",
       "VLA-GSB-8-RT",
-      "OPNAVINST 4660.3B"
+      "NAVAIR 00-80T-105"
     ],
     answer: 2,
     ref: "VLA-GSB-8-RT",
-    rationale: "VLA-GSB-8-RT covers Visual Landing Aids certification requirements for flight operations on CV and CVN aircraft carriers. NAVAIR 51-50AAA-2 covers shore-based airfield marking and lighting."
+    rationale: "VLA-GSB-8-RT covers Visual Landing Aids certification requirements for flight operations on CV and CVN carriers. NAVAIR 51-50AAA-2 covers shore-based airfield marking and lighting."
   },
   {
     id: "fo-4",
     topic: "flight-ops",
     level: "E-7",
-    question: "During night aircraft taxi operations, a Plane Director needs to signal the pilot to execute an emergency stop. Which standard signal action must be given?",
+    question: "During night aircraft taxi operations, which illuminated wand signal directs the pilot to execute an immediate emergency stop?",
     options: [
-      "Hold one wand vertically overhead in a steady position",
-      "Cross illuminated wands above the head and hold motionless",
-      "Wave one wand in a figure-eight in front of the waist",
-      "Point both wands downward toward the nose wheel"
+      "Wands held vertically overhead in a steady position",
+      "Wands swept repeatedly downward from waist to knees",
+      "Wands crossed above the head and held motionless",
+      "Wands extended laterally while pivoting at the waist"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 00-80T-113",
-    rationale: "Under Aircraft Signals NATOPS, crossing arms/wands overhead signals an emergency stop — distinct from a normal stop signal (crossed forearms or raised vertical wands brought together)."
+    rationale: "Under Aircraft Signals NATOPS, crossing arms/wands overhead and holding motionless signals an emergency stop, distinct from standard slow-down or normal-stop signals."
   },
   {
     id: "fo-5",
     topic: "flight-ops",
     level: "E-7",
-    question: "Which shipboard NATOPS manual specifically governs aircraft operating procedures for LPD and ESB class ships?",
+    question: "Which shipboard NATOPS manual specifically governs aircraft operating procedures aboard LPD and ESB class ships?",
     options: [
       "NAVAIR 00-80T-105",
       "NAVAIR 00-80T-106",
@@ -77,22 +77,22 @@ window.ABHC_QUESTIONS = [
     ],
     answer: 3,
     ref: "NAVAIR 00-80T-126 (Ch 5, 6, 10, App P)",
-    rationale: "NAVAIR 00-80T-126 covers aircraft operating procedures for LPD/ESB ships. 00-80T-105 is CV NATOPS, 00-80T-106 is LHA/LHD NATOPS, and 00-80T-120 is CVN Flight/Hangar Deck NATOPS."
+    rationale: "NAVAIR 00-80T-126 governs LPD/ESB shipboard aircraft ops. 00-80T-105 is CV NATOPS, 00-80T-106 is LHA/LHD NATOPS, and 00-80T-120 is CVN Flight/Hangar Deck NATOPS."
   },
   {
     id: "fo-6",
     topic: "flight-ops",
     level: "E-7",
-    question: "When transitioning a ship from daytime to night flight operations, which supervisory practice best reduces deck mishap risk?",
+    question: "When transitioning flight quarters from daytime to night operations with the same deck crew, which supervisory action most effectively mitigates transition risk?",
     options: [
-      "Skip the transition brief if the same crew worked the afternoon launch",
-      "Conduct a focused night-ops brief covering lighting/NVD compatibility, blind spots, emergency signals, and crew fatigue checks",
-      "Double the number of personnel standing inside aircraft intake danger zones",
-      "Allow unbriefed visitors on the flight deck to observe the first recovery"
+      "Relying on the afternoon launch brief to maintain deck tempo and avoid delay",
+      "Conducting a focused night-transition brief on lighting, blind spots, and fatigue",
+      "Reassigning all plane directors to the hangar bay until the first recovery traps",
+      "Suspending standard sound-powered phone discipline in favor of hand signals only"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-105 / 00-80T-106 / OPNAVINST 5100.19F",
-    rationale: "An E-7 Chief mitigates night transition risk through a deliberate Operational Risk Management (ORM) brief covering lighting/NVD procedures, restricted visibility, wands/signals, and crew fatigue/watch rotation."
+    rationale: "Even with the same crew, a deliberate dusk/night-transition ORM brief covering lighting/NVD compatibility, restricted visibility, emergency wand signals, and fatigue reduces mishap risk."
   },
 
   // ===================== 2. AIRCRAFT HANDLING (6) =====================
@@ -100,91 +100,91 @@ window.ABHC_QUESTIONS = [
     id: "ah-1",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "Which jersey and helmet color combination identifies Aircraft Directors, Landing Signalmen Enlisted (LSEs), Catapult/Arresting Gear Officers, and Plane Handling Officers?",
+    question: "Which jersey color identifies Aircraft Directors, Landing Signalmen Enlisted (LSEs), and Aircraft Handling Officers on the flight deck?",
     options: [
-      "Blue jersey",
-      "Yellow jersey",
-      "Purple jersey",
-      "Green jersey"
+      "Blue",
+      "Yellow",
+      "Green",
+      "White"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-120 / NAVEDTRA 14353A",
-    rationale: "Yellow jerseys identify directors, LSEs, and aircraft handling officers. Blue is plane handlers/chocks & chains/tractor drivers; Purple is fuels; Green is catapult/arresting gear/maintenance/hook runners."
+    rationale: "Yellow jerseys identify directors, LSEs, and handling/catapult/arresting gear officers. Blue is plane handlers/chocks & chains; Green is catapult/AG/maintenance/hook runners; White is safety/medical/QA."
   },
   {
     id: "ah-2",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "You observe a junior handler preparing to use a tie-down chain with a visibly cracked hook during worsening sea states. As the Hangar/Flight Deck Chief, what is the required action?",
+    question: "Upon discovering a tie-down chain with a hairline crack in the hook during worsening sea states, which action complies with aircraft securing standards?",
     options: [
-      "Allow temporary use on an auxiliary tie-down point until the next port visit",
-      "Remove the defective chain from service immediately, tag it as defective, replace it with a serviceable chain, and document/report it",
-      "Paint over the crack to prevent corrosion and tighten the turnbuckle",
-      "Switch the chain to a lighter helicopter spot"
+      "Downgrade the chain to an auxiliary tie-down point until the next in-port period",
+      "Leave the chain installed under reduced tension until a backup unit is staged",
+      "Tag and remove the chain from service immediately, replace it, and document",
+      "Swap the chain to a lighter airframe inside the hangar bay for temporary use"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 17-1-537 (WP 005 00–009 00)",
-    rationale: "Damaged restraining devices must never remain in service. Pull the defective assembly immediately, replace it with a certified serviceable unit, inspect neighboring gear, and train the crew on pre-use inspection."
+    rationale: "Defective restraining devices must never remain in service on any aircraft or deck location. Pull and tag immediately, replace with a serviceable unit, and inspect adjacent gear."
   },
   {
     id: "ah-3",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "During a hangar deck aircraft move on a CVN, what is the single most important supervisory control to prevent hangar bay collisions?",
+    question: "During a hangar bay aircraft repositioning move, which combination of controls serves as the primary safeguard against structural collisions?",
     options: [
-      "Let the tractor driver rely solely on mirrors without wing walkers",
-      "Assign dedicated, briefed wing walkers/tail walkers with whistles, a clear route plan, positive stop authority, and controlled towing speed",
-      "Tow aircraft in reverse at maximum gear to reduce transit time",
-      "Turn off hangar bay lights to improve contrast"
+      "High-speed towing to minimize transit time and open hangar doors for visibility",
+      "Briefed wing/tail walkers with whistles, clear route plan, and positive stop control",
+      "Auxiliary tractor mirrors, unbriefed plane handlers, and rear-facing tow orientation",
+      "Single plane director positioned aft of the tractor with dimmed bay lighting"
     ],
     answer: 1,
     ref: "NAVAIR 00-80T-120 / 00-80T-96",
-    rationale: "Controlled towing speed, clear communication between director and driver, properly positioned wing/tail walkers with whistles, and positive stop authority are essential safeguards for tight hangar bay moves."
+    rationale: "Controlled towing speed, clear route planning, properly positioned wing/tail walkers with whistles, and positive stop authority prevent tight hangar bay strikes."
   },
   {
     id: "ah-4",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "Which technical manual governs shipboard tow tractor A/S32A-49 (STT50 TEC GPMM) and ballast plate GSU-383/E intermediate maintenance/operation referenced in the Jan 2027 bib?",
+    question: "Which technical manual on the January 2027 bibliography governs the A/S32A-49 shipboard tow tractor and GSU-383/E ballast plate?",
     options: [
-      "NAVAIR 19-1-163 (WP 003 00)",
       "NAVAIR 17-1-537 (WP 005 00)",
-      "NAVAIR 51-5-31 (WP 004 00)",
-      "NAVAIR 00-80R-19"
+      "NAVAIR 19-1-163 (WP 003 00)",
+      "NAVAIR 00-80T-96 (WP 005 00)",
+      "NAVAIR 51-5-31 (WP 004 00)"
     ],
-    answer: 0,
+    answer: 1,
     ref: "NAVAIR 19-1-163 (WP 003 00) — missing from local archive",
-    rationale: "NAVAIR 19-1-163 (2023), Work Package 003 00 is specifically cited on the January 2027 E-7 bibliography for the A/S32A-49 tow tractor and GSU-383/E ballast plate."
+    rationale: "NAVAIR 19-1-163 (2023), Work Package 003 00 covers intermediate maintenance/operation of the A/S32A-49 (STT50 TEC GPMM) tow tractor and GSU-383/E ballast plate."
   },
   {
     id: "ah-5",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "When heavy weather is forecast afloat, which deck securing level requires the highest number of tie-down chains per aircraft and additional Chief-level verification?",
+    question: "When heavy weather is forecast while underway, which aircraft securing condition requires the highest chain count and supervisor verification?",
     options: [
-      "Initial tie-down only (minimum transit chains)",
-      "Permanent / heavy weather tie-down condition per the applicable aircraft type securing diagram",
-      "Single nose-wheel chock and parking brake set",
-      "Elevator lowering without chains"
+      "Initial tie-down condition with supplemental nose-wheel chocks",
+      "Permanent / heavy-weather tie-down per aircraft securing diagram",
+      "Transit tie-down condition with parking brake set and flaps down",
+      "Maintenance tie-down condition on lowered deck-edge elevators"
     ],
     answer: 1,
     ref: "NAVAIR 17-1-537",
-    rationale: "NAVAIR 17-1-537 establishes increasing tie-down conditions (initial, permanent, heavy weather). Supervisors must verify exact point counts, chain angles, and tensioning against the aircraft-specific securing chart."
+    rationale: "NAVAIR 17-1-537 establishes increasing securing conditions (initial, permanent, heavy weather). Supervisors verify exact point counts, opposing angles, and tensioning per diagram."
   },
   {
     id: "ah-6",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "What common basic handling rule applies to all U.S. Navy support equipment (SE) before towing or operating on deck?",
+    question: "Which prerequisite applies to all Navy support equipment (SE) operators prior to operating tow tractors or handling gear on deck?",
     options: [
-      "Pre-operational safety checks are optional for experienced E-6 and above operators",
-      "Operators must hold valid current licenses/qualifications for the specific SE and complete a pre-use safety inspection",
-      "Parking brakes are only required when seas exceed 10 feet",
-      "Any sailor in a blue jersey may operate any SE during flight quarters"
+      "Minimum paygrade of E-5 regardless of local licensing status",
+      "Verbal sign-off from the Work Center Supervisor prior to launch",
+      "Current equipment-specific license and pre-operational safety check",
+      "Previous deployment experience on any shipboard vehicle platform"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 00-80T-96 (WP 005 00)",
-    rationale: "Under NAVAIR 00-80T-96, SE operators must be properly licensed/certified on the equipment and perform documented pre-operational inspections; supervisors enforce compliance regardless of paygrade."
+    rationale: "Under NAVAIR 00-80T-96, SE operators must hold valid licenses/qualifications for the specific equipment and perform documented pre-use safety inspections regardless of rank."
   },
 
   // ===================== 3. FIREFIGHTING PROCEDURES (AFLOAT) (6) =====================
@@ -192,94 +192,91 @@ window.ABHC_QUESTIONS = [
     id: "ff-1",
     topic: "firefighting-afloat",
     level: "E-7",
-    pendingRev: true,
-    question: "Which class of fire involves energized electrical equipment, and which agent is preferred initially before securing power?",
+    question: "Which fire class involves energized electrical equipment, and which agent is preferred initially prior to verifying power is secured?",
     options: [
-      "Class A; solid-stream seawater",
-      "Class B; straight-stream AFFF",
-      "Class C; non-conductive agent such as CO2 or Halon (and PKP only as last resort due to cleanup/corrosivity), while de-energizing the circuit",
-      "Class D; standard AFFF fog"
+      "Class A; low-velocity seawater fog",
+      "Class B; straight-stream AFFF solution",
+      "Class C; non-conductive CO2 or clean agent",
+      "Class D; dry chemical PKP application"
     ],
     answer: 2,
-    ref: "NSTM 555 Vol 1 Sec 1 (pending Rev 17 verification)",
-    rationale: "Class C fires involve energized electrical equipment. De-energize power whenever possible and use non-conductive agents (CO2/clean agent) first; PKP damages electronics and reduces visibility."
+    ref: "NSTM 555 Vol 1 Sec 1 (Rev 17)",
+    rationale: "Class C fires involve energized electrical equipment. De-energize power whenever feasible and apply non-conductive agents (CO2/clean agent) first; PKP damages electronics."
   },
   {
     id: "ff-2",
     topic: "firefighting-afloat",
     level: "E-7",
-    question: "What is the primary extinguishing mechanism of Aqueous Film-Forming Foam (AFFF) on a Class B fuel fire on the flight deck?",
+    question: "What is the primary extinguishing mechanism of Aqueous Film-Forming Foam (AFFF) applied to a Class B jet-fuel fire?",
     options: [
-      "Chemically reacting with magnesium to form a solid crust",
-      "Creating an aqueous film/vapor seal over the fuel surface to separate oxygen/vapors while cooling the fuel",
-      "Displacing all nitrogen in the open air across the entire deck",
-      "Neutralizing live electrical arcs safely"
+      "Interrupting the chemical chain reaction without surface cooling",
+      "Forming a vapor-sealing aqueous film while cooling the fuel surface",
+      "Displacing ambient oxygen across open exterior weather decks",
+      "Absorbing radiant heat strictly through solid-stream agitation"
     ],
     answer: 1,
     ref: "NAVAIR 00-80R-14",
-    rationale: "AFFF forms a rapid-spreading aqueous film that suppresses flammable vapors and separates fuel from oxygen, while its water content cools the fuel surface and surrounding structure."
+    rationale: "AFFF forms a rapid-spreading aqueous film that suppresses flammable vapors and separates fuel from oxygen, while its water content cools the fuel and hot metal."
   },
   {
     id: "ff-3",
     topic: "firefighting-afloat",
     level: "E-7",
-    question: "In a fuel fire emergency on the flight deck, why is Purple-K Powder (PKP) frequently paired with AFFF in a twin-agent attack?",
+    question: "In a twin-agent flight deck attack combining Purple-K Powder (PKP) and AFFF, what is each agent's specific tactical role?",
     options: [
-      "PKP provides fast initial flame knockdown; AFFF provides vapor seal, cooling, and flashback protection",
-      "PKP cools hot brakes better than water",
-      "PKP replaces the need for SCBA/PPE on the nozzle team",
-      "AFFF is only used to wash PKP off the flight deck after overhaul"
+      "PKP cools hot brakes and fuselage; AFFF sweeps airborne debris clear",
+      "PKP provides rapid flame knockdown; AFFF seals vapors and prevents reflash",
+      "PKP forms the long-term vapor blanket; AFFF initiates chemical knockdown",
+      "PKP secures electrical arcs; AFFF replaces SCBA protection on scene"
     ],
-    answer: 0,
+    answer: 1,
     ref: "NAVAIR 00-80R-14",
-    rationale: "PKP interrupts the combustion chain reaction for rapid knockdown, while AFFF cools the fuel/metal and lays down a vapor-suppressing blanket that prevents reignition."
+    rationale: "PKP interrupts the combustion chain reaction for rapid initial knockdown, while AFFF cools the surface and lays down a vapor-suppressing blanket to prevent reignition."
   },
   {
     id: "ff-4",
     topic: "firefighting-afloat",
     level: "E-7",
-    pendingRev: true,
-    question: "Why does NSTM Chapter 634 (Deck Coverings, General) appear on the ABH E-7 firefighting/handling bibliography?",
+    question: "Which primary technical scope explains why NSTM Chapter 634 (Deck Coverings, General) is included on the ABH E-7 bibliography?",
     options: [
-      "It specifies flight deck arresting cable lubrication schedules",
-      "Deck coverings/nonskid integrity, maintenance, and fire/flammability properties directly affect aircraft traction, FOD, and shipboard fire spread",
-      "It governs shore-based runway threshold lighting colors",
-      "It replaces OPNAVINST 4660.3B for cargo manifests"
+      "Arresting wire lubrication intervals and deck-sheave alignment limits",
+      "Deck coating traction, FOD durability, and shipboard fire-safety properties",
+      "Shore-based runway edge marking pigments and threshold lighting spacing",
+      "Hazardous air cargo tie-down ratios and pallet compatibility charts"
     ],
     answer: 1,
-    ref: "NSTM 634 Vol 1 (pending Rev 4 verification)",
-    rationale: "Flight/hangar deck coverings and nonskid condition impact both safe aircraft handling/traction and fire safety compliance. Verify specific coating/fire specs against Revision 4 once acquired."
+    ref: "NSTM 634 Vol 1 (Rev 4)",
+    rationale: "Flight and hangar deck coverings/nonskid condition directly affect aircraft traction, crew footing, FOD generation, and shipboard fire/smoke compliance."
   },
   {
     id: "ff-5",
     topic: "firefighting-afloat",
     level: "E-7",
-    pendingRev: true,
-    question: "During a shipboard Class D (combustible metal, e.g., magnesium/titanium aircraft components) fire, why must standard solid-stream water or AFFF be used with extreme caution or avoided directly on the burning metal?",
+    question: "Why must direct solid-stream water be avoided on a burning Class D (combustible metal) aircraft component fire?",
     options: [
-      "Water immediately cools magnesium below ignition temperature with zero reaction",
-      "Water reacts violently with burning metals at high temperatures, releasing explosive hydrogen gas and intensifying spattering",
-      "Combustible metal fires extinguish automatically in salt air",
-      "AFFF turns combustible metal fires into Class C fires"
+      "Solid water streams instantly insulate the metal and trap residual heat",
+      "High-temperature metal reacts with water, releasing explosive hydrogen gas",
+      "Seawater converts Class D metal combustion directly into Class C hazards",
+      "Solid streams dilute AFFF proportioning inside nearby shipboard tanks"
     ],
     answer: 1,
-    ref: "NAVAIR 00-80R-14 / NSTM 555 Vol 1 (pending Rev 17)",
-    rationale: "High-temperature burning metals can dissociate water into hydrogen and oxygen, causing violent steam/hydrogen flare-ups. Apply specialized Class D protocols and keep water fog strictly for cooling surrounding exposures as directed."
+    ref: "NAVAIR 00-80R-14 / NSTM 555 Vol 1 (Rev 17)",
+    rationale: "Burning metals like magnesium or titanium can dissociate water into hydrogen and oxygen at extreme temperatures, causing violent flare-ups and molten spatter."
   },
   {
     id: "ff-6",
     topic: "firefighting-afloat",
     level: "E-7",
-    question: "As the ABHC supervising an afloat flight deck fire drill, what is the FIRST priority when evaluating team performance?",
+    question: "When grading a shipboard flight deck fire drill, which performance sequence should an ABHC prioritize first during evaluation?",
     options: [
-      "Fastest stopwatch time even if a team member skips a helmet strap or SCBA check",
-      "Personnel safety, correct PPE/SCBA donning, positive communications, and proper attack angle/agent selection before speed",
-      "Emptying every extinguisher on deck to practice refilling",
-      "Allowing untrained spectators to run the hoseline"
+      "Total elapsed time to extinguish before reviewing PPE straps or comms",
+      "PPE/SCBA integrity, safe approach angle, agent selection, and comms",
+      "Total foam volume expended followed by rapid stowage of hose lines",
+      "Individual hoseman stamina scored separately from team accountability"
     ],
     answer: 1,
     ref: "NAVAIR 00-80R-14 / OPNAVINST 5100.19F",
-    rationale: "Train like you fight safely: an E-7 enforces disciplined PPE/SCBA verification, upwind/crosswind approach, clear command-and-control, and correct agent application—speed follows precision."
+    rationale: "Precision and safety come before speed: disciplined PPE/SCBA checks, upwind approach, proper agent choice, and clear command-and-control build safe combat habits."
   },
 
   // ===================== 4. AIRCRAFT RESCUE PROCEDURES (6) =====================
@@ -287,91 +284,91 @@ window.ABHC_QUESTIONS = [
     id: "ar-1",
     topic: "aircraft-rescue",
     level: "E-7",
-    question: "Which manual provides aircraft-specific emergency rescue information (canopy release locations, ejection seat safing pins, battery disconnects, and cut-in zones)?",
+    question: "Which publication provides aircraft-specific diagrams for canopy release, ejection seat safing pins, battery disconnects, and forcible cut-in zones?",
     options: [
+      "NAVAIR 00-80R-14",
       "NAVAIR 00-80R-14-1",
-      "NAVAIR 00-80R-20",
-      "NAVAIR 51-50AAA-2",
-      "NAVAIR 17-1-537"
+      "NAVAIR 00-80R-19",
+      "NAVAIR 00-80R-20"
     ],
-    answer: 0,
+    answer: 1,
     ref: "NAVAIR 00-80R-14-1",
-    rationale: "NAVAIR 00-80R-14-1 is the NATOPS U.S. Navy Aircraft Emergency Rescue Information Manual, providing type-model-series diagrams for canopy entry, seat safing, and hazard locations."
+    rationale: "NAVAIR 00-80R-14-1 is the Emergency Rescue Information Manual containing type-model-series diagrams for canopy entry, seat safing, and hazard locations."
   },
   {
     id: "ar-2",
     topic: "aircraft-rescue",
     level: "E-7",
-    question: "When approaching a mishap aircraft on deck for pilot rescue, which approach direction is preferred unless terrain, fire, or ordnance hazards dictate otherwise?",
+    question: "Unless fire, terrain, or ordnance dictate otherwise, which approach direction is preferred when moving toward a mishap aircraft for rescue?",
     options: [
-      "Directly behind the jet exhaust pipe",
-      "Upwind and clear of intakes, exhausts, rotor arcs, and weapon firing envelopes",
-      "Directly across the front of a live ordnance station",
-      "Through the thickest smoke plume to stay hidden"
+      "Downwind along the smoke plume to minimize radiant glare",
+      "Aft of the tailpipe at a shallow angle beneath the fuselage",
+      "Upwind and clear of intakes, exhausts, rotors, and weapon arcs",
+      "Perpendicular to the wing station directly beside main landing gear"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 00-80R-14",
-    rationale: "An upwind approach keeps heat, toxic smoke, and flames pushed away from the rescue team while avoiding hazardous intakes, exhausts, rotors, and forward-firing ordnance."
+    rationale: "An upwind approach pushes heat, flame, and toxic smoke away from the rescue team while staying clear of propulsion, rotor, and ordnance hazards."
   },
   {
     id: "ar-3",
     topic: "aircraft-rescue",
     level: "E-7",
-    question: "What is the primary operational rule for rescue personnel regarding an aircraft's hot brakes immediately after an emergency landing or aborted takeoff?",
+    question: "During an aircraft hot-brake emergency, which approach sector protects rescue personnel from exploding wheel-rim fragments?",
     options: [
-      "Approach directly from the side of the wheel assembly and stand facing the rim",
-      "Approach from fore or aft at a safe angle/distance — never stand directly outboard/inboard of the wheel face where exploding wheel fragments project",
-      "Pour cold water directly on glowing brake assemblies immediately",
-      "Chock the wheels tightly against the hot brake rotor while leaning underneath"
+      "Directly outboard of the main wheel face behind a handheld shield",
+      "Fore or aft angles relative to the wheel assembly at a safe standoff",
+      "Directly inboard between the wheel rim and main gear strut door",
+      "Any lateral angle once the fuselage skin stops visibly smoking"
     ],
     answer: 1,
     ref: "NAVAIR 00-80R-14",
-    rationale: "Overheated tires/wheels can fail violently, projecting rim fragments laterally (straight out the sides). Approach from fore/aft angles, establish a danger zone, and follow controlled cooling/fusible-plug procedures."
+    rationale: "Overheated tires/wheels can burst violently, projecting rim fragments laterally out the wheel sides. Approach strictly from fore or aft angles."
   },
   {
     id: "ar-4",
     topic: "aircraft-rescue",
     level: "E-7",
-    question: "Before a rescue team member enters a cockpit equipped with an ejection seat, what must be verified whenever accessible?",
+    question: "Before a rescuer leans into an ejection-seat cockpit to extract aircrew, which safety step must be completed whenever accessible?",
     options: [
-      "That the canopy is completely locked shut",
-      "That the seat safety pins/handles are safe/pinned per the aircraft rescue diagram so inadvertent ejection cannot occur",
-      "That all landing gear pins are removed",
-      "That the aircraft's auxiliary power unit is turned up to maximum RPM"
+      "Verify landing gear downlock pins are installed on both main struts",
+      "Confirm auxiliary power unit is shut off from the exterior aft panel",
+      "Install/verify ejection seat safety pins per 00-80R-14-1 diagrams",
+      "Confirm canopy explosive actuators are primed for secondary release"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 00-80R-14-1",
-    rationale: "Unpinned ejection seats can fire during rescue, causing fatal injury to both the aircrew and the rescuer. Verify and safe seat mechanisms per 00-80R-14-1 procedures before extraction."
+    rationale: "Unpinned ejection seats can fire during extraction, causing fatal injury to both aircrew and rescuer. Always safe/pin per aircraft rescue diagram."
   },
   {
     id: "ar-5",
     topic: "aircraft-rescue",
     level: "E-7",
-    question: "During rescue operations involving a helicopter with rotors still turning or spooling down, what is the safest supervisory rule for rescue team movement?",
+    question: "When approaching a helicopter for rescue while main rotors are still turning or spooling down, which procedure is safest?",
     options: [
-      "Run upright toward the tail rotor to stay visible",
-      "Maintain low posture, approach within the pilot's forward field of view when cleared, and stay strictly clear of tail rotor and drooping main rotor arcs",
-      "Carry long pike poles vertically under the rotor disc",
-      "Approach from downhill under the rotor disc during windy conditions"
+      "Approach from aft of the tail boom to remain clear of downwash",
+      "Approach low within pilot's forward view, clear of rotor arcs",
+      "Hold rescue tools vertically to signal visibility to the aircrew",
+      "Approach directly from the downhill slope during high deck winds"
     ],
     answer: 1,
     ref: "NAVAIR 00-80R-14 / 00-80T-106",
-    rationale: "Spinning/spooling blades dip sharply in gusts and tail rotors are nearly invisible. Approach low, in the pilot's view when possible, keeping all tools horizontal and clear of rotor planes."
+    rationale: "Spinning/spooling blades droop unpredictably in wind gusts and tail rotors are nearly invisible. Stay low, carry tools horizontally, and enter in the pilot's forward field of view."
   },
   {
     id: "ar-6",
     topic: "aircraft-rescue",
     level: "E-7",
-    question: "What is the role of the Flight Deck Chief during an actual Class A/B aircraft emergency rescue evolution?",
+    question: "During an actual flight deck aircraft emergency, which action best reflects the Flight Deck Chief's primary scene responsibility?",
     options: [
-      "Operate the nearest handline personally while letting the team self-direct",
-      "Maintain command presence, coordinate with Air Boss/Handler/Medical/Safety, enforce scene accountability, and ensure backup firefighting protection covers the rescue path",
-      "Immediately move the aircraft out of sight before Safety arrives",
-      "Leave the scene to complete administrative paperwork"
+      "Take over the primary nozzle position to direct foam placement personally",
+      "Coordinate Air Boss/Handler/Medical, enforce accountability, cover rescue path",
+      "Begin clearing debris patterns immediately before Safety inspects the deck",
+      "Remain inside Flight Deck Control to complete the draft mishap narrative"
     ],
     answer: 1,
     ref: "NAVAIR 00-80R-14 / 00-80T-120",
-    rationale: "An E-7 stays at the command/control level: ensuring scene safety, accountability, continuous hose-team protection for rescuers, coordinated triage/extraction, and preservation of mishap evidence once life safety is assured."
+    rationale: "An E-7 maintains command presence: ensuring personnel accountability, continuous backup hose protection for rescuers, coordinated triage/extraction, and comms with Control/Medical."
   },
 
   // ===================== 5. AIRCRAFT SALVAGE PROCEDURES (6) =====================
@@ -379,14 +376,14 @@ window.ABHC_QUESTIONS = [
     id: "as-1",
     topic: "aircraft-salvage",
     level: "E-7",
-    question: "Which pair of manuals separates afloat aircraft crash/salvage operations from ashore aircraft salvage operations?",
+    question: "Which pairing correctly identifies the Navy NATOPS manuals for afloat versus ashore aircraft salvage operations?",
     options: [
-      "00-80R-19 (Afloat) and 00-80R-20 (Ashore)",
       "00-80R-14 (Afloat) and 00-80R-14-1 (Ashore)",
+      "00-80R-19 (Afloat) and 00-80R-20 (Ashore)",
       "00-80T-105 (Afloat) and 00-80T-126 (Ashore)",
-      "17-1-537 (Afloat) and 19-1-163 (Ashore)"
+      "00-80R-20 (Afloat) and 00-80R-19 (Ashore)"
     ],
-    answer: 0,
+    answer: 1,
     ref: "NAVAIR 00-80R-19 & NAVAIR 00-80R-20",
     rationale: "NAVAIR 00-80R-19 covers Crash & Salvage Operations Afloat; NAVAIR 00-80R-20 covers Aircraft Salvage Operations Ashore."
   },
@@ -394,176 +391,191 @@ window.ABHC_QUESTIONS = [
     id: "as-2",
     topic: "aircraft-salvage",
     level: "E-7",
-    question: "After fire is extinguished and personnel rescue is complete, what must happen before initiating non-emergency salvage movement of a mishap aircraft?",
+    question: "Once fire is extinguished and personnel are clear, what coordination step precedes non-emergency salvage movement of a mishap aircraft?",
     options: [
-      "Immediately push the aircraft overboard to reopen the deck",
-      "Coordinate with the Safety Officer / Aviation Mishap Board (AMB) to preserve evidence unless urgent operational hazard requires immediate clearance",
-      "Scrub all cockpit switches and reset circuit breakers to neutral",
-      "Discard broken structural pieces during the initial FOD walkdown"
+      "Confirm the aircraft fuel tanks are topped off to stabilize center of gravity",
+      "Coordinate with Safety Officer / Mishap Board to preserve scene evidence",
+      "Return cockpit switches and throttles to neutral before taking photographs",
+      "Conduct a full FOD sweep that removes fractured parts prior to documentation"
     ],
     answer: 1,
     ref: "NAVAIR 00-80R-19 / 00-80R-20",
-    rationale: "Once life safety and fire hazards are controlled, preserving switch positions, debris patterns, and physical evidence is essential for mishap investigation unless an immediate ship/runway emergency dictates moving it."
+    rationale: "Unless an urgent operational danger requires immediate deck/runway clearing, preserve wreckage and switch positions until Safety/AMB coordinates documentation."
   },
   {
     id: "as-3",
     topic: "aircraft-salvage",
     level: "E-7",
-    question: "During shipboard crane salvage lifting of a damaged aircraft, what critical rigging rule must the supervising Chief enforce?",
+    question: "Before initiating a shipboard crane lift of a damaged aircraft, which rigging verification is most critical?",
     options: [
-      "Use any uninspected sling available if it looks thick enough",
-      "Verify crane/sling safe working load (SWL) exceeds the aircraft's estimated weight (including trapped water/fuel/foam), inspect all rigging hardware, and keep personnel out from under suspended loads",
-      "Allow sailors to stand beneath the fuselage to guide the landing gear",
-      "Attach lift straps solely to flight control surfaces"
+      "Estimate empty book weight only so the crane boom stays within reach",
+      "Attach lift straps to flight control surfaces to avoid fuselage skin",
+      "Verify crane/sling SWL exceeds actual damaged weight including trapped fluids",
+      "Stage two spotters beneath the fuselage to guide landing gear alignment"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 00-80R-19",
-    rationale: "Salvage weight can exceed normal empty weight due to trapped water, foam, or fuel. Always verify rated SWL, pre-inspect slings/shackles, use tag lines, and enforce a strict clear zone under suspended loads."
+    rationale: "Salvaged aircraft can weigh significantly more than empty weight due to trapped firefighting water, foam, or fuel. Verify SWL, pre-inspect gear, and keep everyone clear of suspended loads."
   },
   {
     id: "as-4",
     topic: "aircraft-salvage",
     level: "E-7",
-    question: "Before moving a damaged aircraft with collapsed or sheared landing gear, what should the salvage team assess first?",
+    question: "When planning movement of a crippled aircraft with sheared or collapsed landing gear, what should the salvage team assess first?",
     options: [
-      "Composite/structural hazard PPE (carbon fiber dust), hazardous fluids/ordnance status, center of gravity, and approved lifting/dollies method",
-      "Whether the aircraft still has fuel to taxi off deck",
-      "Only the outside paint condition",
-      "Skipping safety briefs to save 10 minutes"
+      "Whether nosewheel steering can be bypassed for standard high-speed towing",
+      "Composite/fluid/ordnance hazards, updated CG, and approved lifting method",
+      "Exterior livery touch-up requirements and hangar bay door paint clearances",
+      "Whether an adjacent aircraft can share the same deck padeye during lifting"
     ],
-    answer: 0,
+    answer: 1,
     ref: "NAVAIR 00-80R-19 / 00-80R-20",
-    rationale: "Damaged aircraft often expose shattered composite fibers, hydraulic fluids, fuel, pressurized vessels, or armed systems. Proper PPE, hazard safing, CG assessment, and approved lifting/moving gear prevent secondary injuries."
+    rationale: "Damaged aircraft expose sharp composites, fluids, pressurized vessels, or armed systems. Assess hazards, PPE, shifted CG, and approved dollies/slings before moving."
   },
   {
     id: "as-5",
     topic: "aircraft-salvage",
     level: "E-7",
-    question: "When operating the shipboard crash crane (e.g., CVCC/LHA crane) for aircraft salvage, who communicates lifting directions to the crane operator?",
+    question: "During shipboard crash crane salvage operations, who is authorized to direct lift movements to the crane operator?",
     options: [
-      "Every team member shouting instructions simultaneously",
-      "A single designated, qualified rigger/director using standard crane signals",
-      "The newest undesignated airman on deck",
-      "The pilot inside the damaged aircraft"
+      "Any petty officer standing inside the elevator pit with a whistle",
+      "One designated, qualified rigger/signalman using standard crane signals",
+      "The senior pilot involved in the incident via cockpit hand signals",
+      "All wing walkers simultaneously over the open flight deck radio net"
     ],
     answer: 1,
     ref: "NAVAIR 00-80R-19",
-    rationale: "One designated signalman prevents conflicting commands. Anyone may call an emergency stop, and the operator must stop immediately whenever stop is signaled or visual/radio contact is lost."
+    rationale: "Only ONE designated signalman directs the operator to prevent conflicting commands. Anyone may call an emergency stop, and lost visual/radio contact halts motion."
   },
   {
     id: "as-6",
     topic: "aircraft-salvage",
     level: "E-7",
-    question: "Why is composite fiber exposure (burned or fractured carbon-fiber/advanced composites) a major concern during post-crash salvage?",
+    question: "Why do burned or fractured advanced composite aircraft structures require heightened PPE during post-crash salvage?",
     options: [
-      "It has no health hazard and requires no PPE",
-      "Broken/burned fibers release hazardous inhalable particles and skin irritants requiring appropriate respiratory and protective PPE plus wet-down/containment procedures",
-      "It only affects metal propeller aircraft",
-      "It dissolves instantly in seawater"
+      "Shattered composite layers become conductive and discharge static arcs",
+      "Damaged fibers release hazardous inhalable particles and skin irritants",
+      "Wet composites expand rapidly and destabilize adjacent steel bulkheads",
+      "Exposed carbon resin neutralizes AFFF foam blankets immediately on contact"
     ],
     answer: 1,
     ref: "NAVAIR 00-80R-14 / 00-80R-19 / 00-80R-20",
-    rationale: "Fractured or burned composite materials produce microscopic sharp fibers and toxic decomposition products. Supervisors enforce respiratory/dermal PPE, minimize disturbance, and apply containment/decon procedures."
+    rationale: "Fractured/burned carbon composites generate microscopic sharp fibers and toxic decomposition products, requiring respiratory/dermal PPE and dust containment."
   },
 
-  // ===================== 6. SHORE-BASED OPS & AIR TERMINAL PROC (6) =====================
+  // ===================== 6. SHORE-BASED OPS & AIR TERMINAL PROC (7) =====================
   {
     id: "sa-1",
     topic: "shore-air-terminal",
     level: "E-7",
-    question: "Which manual establishes general requirements for shore-based airfield marking and lighting referenced on the January 2027 E-7 bib?",
+    question: "Which manual and work package on the January 2027 bib establish general requirements for shore-based airfield marking and lighting?",
     options: [
-      "NAVAIR 51-50AAA-2 (with Change-3), WP 003 13",
-      "VLA-GSB-8-RT",
-      "NAVAIR 00-80T-126",
-      "NAVSEAINST 4790.8D"
+      "NAVAIR 51-5-31, WP 003 00",
+      "NAVAIR 51-50AAA-2 (Chg-3), WP 003 13",
+      "VLA-GSB-8-RT, Section 4",
+      "OPNAVINST 4660.3B, Chapter 2"
     ],
-    answer: 0,
+    answer: 1,
     ref: "NAVAIR 51-50AAA-2 (with Change-3), WP 003 13",
-    rationale: "NAVAIR 51-50AAA-2 covers shore-based airfield marking and lighting. WP 003 13 is specifically called out on the Jan 2027 bibliography."
+    rationale: "NAVAIR 51-50AAA-2 (with Change-3), WP 003 13 covers shore-based airfield marking and lighting."
   },
   {
     id: "sa-2",
     topic: "shore-air-terminal",
     level: "E-7",
-    question: "Which manual covers the E28 Emergency Runway Arresting Gear (Work Packages 003 00 and 004 00)?",
+    question: "Which publication and work packages govern the E28 Emergency Runway Arresting Gear listed on the January 2027 bibliography?",
     options: [
-      "NAVAIR 17-1-537",
-      "NAVAIR 51-5-31 (2020)",
-      "NAVAIR 19-1-163",
-      "OPNAVINST 4660.3B"
+      "NAVAIR 17-1-537, WP 005 00 and 006 00",
+      "NAVAIR 19-1-163, WP 003 00 and 005 00",
+      "NAVAIR 51-5-31 (2020), WP 003 00 and 004 00",
+      "NAVAIR 51-50AAA-2, WP 003 13 and 004 00"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVAIR 51-5-31 (2020), WP 003 00 & 004 00 — missing from local archive",
-    rationale: "NAVAIR 51-5-31 (2020) governs the E28 Emergency Runway Arresting Gear. Make sure to obtain this manual locally to review WP 003 00 and 004 00."
+    rationale: "NAVAIR 51-5-31 (2020), Work Packages 003 00 and 004 00 cover the E28 Emergency Runway Arresting Gear."
   },
   {
     id: "sa-3",
     topic: "shore-air-terminal",
     level: "E-7",
-    question: "Which instruction governs United States Navy Air Terminal Procedures (passenger/cargo handling, hazardous cargo documentation, and terminal operations)?",
+    question: "Which directive establishes U.S. Navy Air Terminal Procedures covering passenger/cargo handling, baggage, mail, and MEDEVAC?",
     options: [
-      "OPNAVINST 4660.3B",
       "OPNAVINST 5100.19F",
       "OPNAV M-5100.23",
-      "NAVEDTRA 14353A"
+      "OPNAVINST 4660.3B",
+      "NAVSEAINST 4790.8D"
     ],
-    answer: 0,
+    answer: 2,
     ref: "OPNAVINST 4660.3B",
-    rationale: "OPNAVINST 4660.3B (22 Mar 2019) is the primary instruction for Navy Air Terminal Procedures covering passenger/baggage/cargo handling, mail, and MEDEVAC documentation."
+    rationale: "OPNAVINST 4660.3B (22 Mar 2019) is the primary instruction governing Navy Air Terminal Procedures."
   },
   {
     id: "sa-4",
     topic: "shore-air-terminal",
     level: "E-7",
-    question: "In standard shore-based airfield lighting and markings, what colors distinguish standard runway edge lights vs. taxiway edge lights?",
+    question: "Which color pairing correctly distinguishes standard shore-based runway edge lights from taxiway edge lights?",
     options: [
-      "Runway edge: Blue; Taxiway edge: White",
-      "Runway edge: White (transitioning to amber/yellow in caution zones); Taxiway edge: Blue",
-      "Runway edge: Red; Taxiway edge: Green",
-      "Both runway and taxiway edge lights are solid green"
+      "Runway edge: Blue; Taxiway edge: White (amber in caution zones)",
+      "Runway edge: White (yellow in caution zones); Taxiway edge: Blue",
+      "Runway edge: Green; Taxiway edge: Amber throughout the apron",
+      "Runway edge: Red on both sides; Taxiway edge: Alternating white"
     ],
     answer: 1,
     ref: "NAVAIR 51-50AAA-2",
-    rationale: "Runway edge lights are white (with yellow in the final caution segment on instrument runways), while taxiway edge lights are blue."
+    rationale: "Runway edge lights are white (yellow/amber in the final caution zone on instrument runways), while taxiway edge lights are blue."
   },
   {
     id: "sa-5",
     topic: "shore-air-terminal",
     level: "E-7",
-    question: "When supervising air terminal cargo loading/manifesting, what is a critical safety check before clearing hazardous cargo onto an aircraft?",
+    question: "Prior to clearing hazardous cargo (HAZMAT) aboard an aircraft at a Navy air terminal, which verification package is mandatory?",
     options: [
-      "Load hazardous material without documentation if the flight is running behind schedule",
-      "Verify proper hazardous cargo declaration/certification, packaging/labeling, compatibility segregation, and aircraft weight-and-balance limits",
-      "Place all flammable liquids directly next to passenger seating",
-      "Omit the aircraft commander from hazardous cargo notification"
+      "Customs clearance sticker, verbal crew notice, and baggage claim ticket",
+      "Certified declaration, compliant labeling, segregation, weight/balance, PIC notice",
+      "Temporary pallet wrap, manifest estimate, and destination gate assignment",
+      "Airfield vehicle escort pass, weather brief, and passenger seating chart"
     ],
     answer: 1,
     ref: "OPNAVINST 4660.3B",
-    rationale: "Hazardous material (HAZMAT) errors in air transport are catastrophic. Supervisors must verify accurate paperwork, compliant packaging/labeling, compatibility rules, weight/balance, and PIC notification."
+    rationale: "HAZMAT air transport requires certified declarations, compliant packaging/labeling, compatibility segregation, weight/balance limits, and pilot-in-command notification."
   },
   {
     id: "sa-6",
     topic: "shore-air-terminal",
     level: "E-7",
-    question: "As an ABHC overseeing an ashore runway arresting gear crew, what must happen immediately following a hook-engagement arrestment?",
+    question: "Immediately following an aircraft hook engagement on an ashore E28 arresting gear system, which sequence restores the runway safely?",
     options: [
-      "Leave the pendant stretched across the runway for the next takeoff",
-      "Clear/inspect the runway, retract/reset the E28 system per checklist, inspect pendant/tape/anchoring for damage, and coordinate tower/airfield status before reopening",
-      "Skip the tape and pendant inspection if the pilot says the landing felt smooth",
-      "Allow ground vehicles to drive over the tensioned pendant"
+      "Reset the energy absorber first, reopen the runway, then inspect tape wear",
+      "Retract/reset per checklist, inspect pendant/tape/anchors, coordinate with Tower",
+      "Leave the pendant rigged across the runway and log engagement hours later",
+      "De-tension anchors, notify maintenance control, and skip FOD walkdown"
     ],
     answer: 1,
     ref: "NAVAIR 51-5-31",
-    rationale: "Every arrestment requires a disciplined post-arrestment inspection and reset per NAVAIR 51-5-31 before declaring the gear back in battery and coordinating runway status with Airfield Operations/Tower."
+    rationale: "Every arrestment requires thorough post-engagement inspection of pendant, tape, and anchors plus reset per checklist before reporting status back to Tower/Airfield Ops."
+  },
+  {
+    id: "sa-7",
+    topic: "shore-air-terminal",
+    level: "E-7",
+    question: "Under OPNAVINST 4660.3B, who designates the Air Terminal Officer (ATO) to manage air terminal functions at a naval installation?",
+    options: [
+      "The embarked Air Wing Commander on deployment rotation",
+      "The installation Commanding Officer (primary or collateral duty)",
+      "The regional NAVFAC airfield engineering division director",
+      "The senior qualified passenger manifested on the outbound flight"
+    ],
+    answer: 1,
+    ref: "OPNAVINST 4660.3B (p. 2, Sec 5a)",
+    rationale: "Installation Commanding Officers designate an Air Terminal Officer (officer, enlisted, or civilian) as a primary or collateral duty to manage air terminal functions."
   },
 
-  // ===================== 7. MAINTENANCE, MATERIAL & MANAGEMENT / SAFETY (6) =====================
+  // ===================== 7. MAINTENANCE, MATERIAL & MANAGEMENT / SAFETY (7) =====================
   {
     id: "mm-1",
     topic: "mmm-safety",
     level: "E-7",
-    question: "Which instruction is the Ships' Maintenance and Material Management (3-M) Manual listed on the January 2027 ABH E-7 bibliography?",
+    question: "Which directive is the Ships' Maintenance and Material Management (3-M) Manual listed on the January 2027 ABH E-7 bibliography?",
     options: [
       "OPNAVINST 4790.4F",
       "NAVSEAINST 4790.8D",
@@ -572,97 +584,82 @@ window.ABHC_QUESTIONS = [
     ],
     answer: 1,
     ref: "NAVSEAINST 4790.8D",
-    rationale: "NAVSEAINST 4790.8D (17 Jun 2021) is the Ship's 3-M Manual (procedures for PMS, spot checks, CSMP, etc.). OPNAVINST 4790.4F is the higher-level 3-M Policy instruction."
+    rationale: "NAVSEAINST 4790.8D (17 Jun 2021) is the Ship's 3-M Manual (procedures for PMS, spot checks, CSMP). OPNAVINST 4790.4F is higher-level 3-M Policy."
   },
   {
     id: "mm-2",
     topic: "mmm-safety",
     level: "E-7",
-    question: "When conducting a 3-M PMS spot check as a Chief Petty Officer, what is the primary goal of the spot check?",
+    question: "What is the primary leadership objective of a Chief Petty Officer conducting a 3-M PMS spot check?",
     options: [
-      "Catch sailors making minor paperwork typos to assign punitive actions",
-      "Validate that maintenance is being accomplished properly, safely, and in accordance with the MRC — including tools, PPE, tags, and sailor proficiency — while coaching and improving readiness",
-      "Sign off completed checks from memory in the office without going to the space",
-      "Eliminate the need for the Work Center Supervisor to review SKED"
+      "Verify accurate SKED signatures in the office prior to the weekly briefing",
+      "Identify minor clerical errors to establish formal counseling documentation",
+      "Validate safe MRC execution, tools, PPE, tags, and sailor proficiency",
+      "Consolidate overdue monthly checks onto a single deferred work request"
     ],
-    answer: 1,
+    answer: 2,
     ref: "NAVSEAINST 4790.8D",
-    rationale: "Spot checks are leadership verification and mentorship tools: they validate material readiness, MRC compliance, safety/tag-out, and proper reporting so equipment works when needed."
+    rationale: "Spot checks validate material readiness, safe MRC execution, proper tools/PPE/tag-outs, and sailor understanding while mentoring the team."
   },
   {
     id: "mm-3",
     topic: "mmm-safety",
     level: "E-7",
-    question: "What is the key scope difference between OPNAVINST 5100.19F and OPNAV M-5100.23 on the ABH E-7 bibliography?",
+    question: "How do OPNAVINST 5100.19F and OPNAV M-5100.23 differ in scope on the ABH E-7 bibliography?",
     options: [
-      "5100.19F is Forces Afloat SOH Manual; M-5100.23 is the ashore Navy SOH Manual (Ch 4 cited)",
-      "5100.19F is strictly for aviation squadrons ashore; M-5100.23 is strictly for submarines",
-      "They are identical duplicates published under different numbers",
-      "Neither covers personal protective equipment (PPE)"
+      "5100.19F covers Forces Afloat (Sec A, B, D); M-5100.23 covers Navy SOH (Ch 4)",
+      "5100.19F covers shore airfields only; M-5100.23 covers submarines exclusively",
+      "5100.19F sets PMS scheduling rules; M-5100.23 sets hazardous cargo labeling",
+      "5100.19F supersedes M-5100.23 across both afloat and shore installations"
     ],
     answer: 0,
     ref: "OPNAVINST 5100.19F (Sec A, B, D) & OPNAV M-5100.23 (Ch 4)",
-    rationale: "OPNAVINST 5100.19F governs Navy Safety & Occupational Health for Forces Afloat; OPNAV M-5100.23 (with Change-3, Ch 4) governs the broader/ashore Navy SOH program."
+    rationale: "OPNAVINST 5100.19F governs Navy SOH for Forces Afloat; OPNAV M-5100.23 (with Change-3, Ch 4) governs the broader/ashore Navy SOH program."
   },
   {
     id: "mm-4",
     topic: "mmm-safety",
     level: "E-7",
-    question: "Which tool records and tracks shipboard equipment deficiencies that require work, parts, or off-ship/IMA assistance within the 3-M system?",
+    question: "Which 3-M database records and tracks shipboard equipment deficiencies requiring parts, deferred repair, or off-ship/IMA support?",
     options: [
-      "Personal notebook kept in the Chief's desk",
+      "Monthly Maintenance Plan (MMP)",
       "Current Ship's Maintenance Project (CSMP)",
-      "Watch bill roster",
-      "Flight Deck Status Board (Ouija Board)"
+      "Feedback Report (FBR) Archive",
+      "Quarterly Spot-Check Summary Log"
     ],
     answer: 1,
     ref: "NAVSEAINST 4790.8D",
-    rationale: "The CSMP is the centralized 3-M database for tracking deferred maintenance, material deficiencies, and repair actions across shipboard work centers."
+    rationale: "The CSMP is the centralized 3-M record for tracking deferred maintenance, material deficiencies, and repair actions across shipboard work centers."
   },
   {
     id: "mm-5",
     topic: "mmm-safety",
     level: "E-7",
-    question: "In the Hierarchy of Controls used in Navy SOH risk management, which hazard control is considered the FIRST/most effective preference when feasible, and which is the LAST line of defense?",
+    question: "Within the Navy SOH Hierarchy of Controls, which pairing correctly lists the MOST effective control and the LAST line of defense?",
     options: [
-      "First: Personal Protective Equipment (PPE); Last: Elimination",
-      "First: Elimination/Substitution (then Engineering Controls); Last: PPE",
-      "First: Administrative warnings; Last: Substitution",
-      "All controls are equally effective regardless of exposure"
+      "Most effective: Engineering controls; Last line: Administrative procedures",
+      "Most effective: Elimination/Substitution; Last line: Personal Protective Equipment",
+      "Most effective: Personal Protective Equipment; Last line: Administrative controls",
+      "Most effective: Administrative warnings; Last line: Elimination/Substitution"
     ],
     answer: 1,
     ref: "OPNAVINST 5100.19F / OPNAV M-5100.23",
-    rationale: "Eliminating or substituting the hazard is the most effective control, followed by engineering controls and administrative controls; PPE is essential but is the last line of defense when hazards cannot be fully engineered out."
+    rationale: "Elimination/Substitution is most effective, followed by Engineering Controls and Administrative Controls; PPE is essential but is the last line of defense."
   },
   {
     id: "mm-6",
     topic: "mmm-safety",
     level: "E-7",
-    question: "A division work center is behind on several PMS checks due to high operational tempo and missing repair parts. What is the BEST E-7 response?",
+    question: "When a work center accumulates overdue PMS checks due to operational tempo and missing parts, which LCPO action upholds 3-M integrity?",
     options: [
-      "Instruct the WCS to mark them accomplished so the readiness graph stays green",
-      "Review the backlog truthfully, issue approved deferrals/reschedules/CASREPs as appropriate, verify safety-critical checks are prioritized, escalate parts blockers, and protect honest 3-M reporting",
-      "Delete the equipment from the division's inventory",
-      "Ignore the backlog until the next INSURV inspection"
+      "Close low-risk checks as accomplished and track replacement parts informally",
+      "Prioritize safety-critical checks, document true deferrals/CASREPs, expedite parts",
+      "Reassign overdue checks to next quarter without entering formal justifications",
+      "Remove the affected equipment from the divisional check schedule temporarily"
     ],
     answer: 1,
     ref: "NAVSEAINST 4790.8D",
-    rationale: "Integrity in 3-M is non-negotiable. Pencil-whipping hides real risk; Chiefs protect honest reporting, prioritize safety-of-flight/ship checks, document real deferrals/feedback reports, and drive supply resolution."
-  },
-  {
-    id: "sa-7",
-    topic: "shore-air-terminal",
-    level: "E-7",
-    question: "Under OPNAVINST 4660.3B, who designates the Air Terminal Officer (ATO) to manage air terminal functions at a naval installation providing air terminal services?",
-    options: [
-      "The installation Commanding Officer (as a primary or collateral duty)",
-      "The embarked Air Wing Commander only",
-      "The senior passenger on the manifest",
-      "The NAVSEA Safety Officer"
-    ],
-    answer: 0,
-    ref: "OPNAVINST 4660.3B (p. 2, Sec 5a)",
-    rationale: "Installation Commanding Officers designate an Air Terminal Officer (officer, enlisted, or civilian) as a primary or collateral duty to manage air terminal operations."
+    rationale: "Integrity in 3-M is non-negotiable. Prioritize safety-critical maintenance, report truthfully via deferrals/CSMP/CASREPs, and drive supply resolution."
   },
   {
     id: "mm-7",
@@ -670,13 +667,13 @@ window.ABHC_QUESTIONS = [
     level: "E-7",
     question: "In the base OPNAV M-5100.23 Navy Safety and Occupational Health Manual, what is the primary subject of Chapter 4?",
     options: [
-      "Aviation arresting gear overhaul tolerances",
+      "Personal Protective Equipment Standards and Fit Testing",
+      "Hazard Abatement, Inspections, and Deficiency Tracking",
       "Safety and Occupational Health Councils and Committees",
-      "Shipboard tow tractor hydraulic fluid specs",
-      "Passenger customs and baggage claims"
+      "Radiation Safety and Non-Ionizing Exposure Controls"
     ],
-    answer: 1,
+    answer: 2,
     ref: "OPNAV M-5100.23 (Ch 4 — verify Change-3)",
-    rationale: "Chapter 4 of OPNAV M-5100.23 addresses SOH Councils and Committees. Always double-check against Change-3 once verified."
+    rationale: "Chapter 4 of the base OPNAV M-5100.23 manual addresses SOH Councils and Committees. Always double-check against Change-3 once verified."
   }
 ];
