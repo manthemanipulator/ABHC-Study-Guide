@@ -324,16 +324,16 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "mm-14",
     topic: "mmm-safety",
     level: "E-7",
-    question: "Under OPNAVINST 5100.19F (Forces Afloat SOH Manual), which three sections are explicitly listed on the January 2027 ABH E-7 bibliography?",
+    question: "Under OPNAVINST 5100.19F (Forces Afloat SOH Manual), who holds overall responsibility for executing an effective Safety and Occupational Health program aboard ship?",
     options: [
-      "Sections A, B, and D",
-      "Sections A, C, and E",
-      "Sections B, C, and D",
-      "Sections C, D, and F"
+      "The Commanding Officer, supported by the Safety Officer and chain of command",
+      "The Regional Shore Safety Office, acting independently of the ship's crew",
+      "The Ship's 3-M Coordinator exclusively during scheduled in-port inspections",
+      "The Division Leading Petty Officer for each individual work center alone"
     ],
     answer: 0,
     ref: "OPNAVINST 5100.19F (Sec A, B, D)",
-    rationale: "Sections A, B, and D are the exact bib scope for OPNAVINST 5100.19F — target your manual reading there first."
+    rationale: "The Commanding Officer holds ultimate responsibility for the ship's SOH program, executed daily through the Safety Officer, department heads, Chiefs, and every watchstander."
   },
   {
     id: "mm-15",

@@ -145,7 +145,7 @@ window.ABHC_QUESTIONS = [
     id: "ah-4",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "Which technical manual on the January 2027 bibliography governs the A/S32A-49 shipboard tow tractor and GSU-383/E ballast plate?",
+    question: "Which technical manual governs intermediate maintenance and operation of the A/S32A-49 shipboard tow tractor and GSU-383/E ballast plate?",
     options: [
       "NAVAIR 17-1-537 (WP 005 00)",
       "NAVAIR 19-1-163 (WP 003 00)",
@@ -237,7 +237,7 @@ window.ABHC_QUESTIONS = [
     id: "ff-4",
     topic: "firefighting-afloat",
     level: "E-7",
-    question: "Which primary technical scope explains why NSTM Chapter 634 (Deck Coverings, General) is included on the ABH E-7 bibliography?",
+    question: "Which primary technical area is governed by NSTM Chapter 634 (Deck Coverings, General) for shipboard flight and hangar decks?",
     options: [
       "Arresting wire lubrication intervals and deck-sheave alignment limits",
       "Deck coating traction, FOD durability, and shipboard fire-safety properties",
@@ -468,7 +468,7 @@ window.ABHC_QUESTIONS = [
     id: "sa-1",
     topic: "shore-air-terminal",
     level: "E-7",
-    question: "Which manual and work package on the January 2027 bib establish general requirements for shore-based airfield marking and lighting?",
+    question: "Which technical manual establishes general requirements for shore-based airfield marking and lighting?",
     options: [
       "NAVAIR 51-5-31, WP 003 00",
       "NAVAIR 51-50AAA-2 (Chg-3), WP 003 13",
@@ -483,7 +483,7 @@ window.ABHC_QUESTIONS = [
     id: "sa-2",
     topic: "shore-air-terminal",
     level: "E-7",
-    question: "Which publication and work packages govern the E28 Emergency Runway Arresting Gear listed on the January 2027 bibliography?",
+    question: "Which technical manual governs organizational operation and maintenance of the E28 Emergency Runway Arresting Gear?",
     options: [
       "NAVAIR 17-1-537, WP 005 00 and 006 00",
       "NAVAIR 19-1-163, WP 003 00 and 005 00",
@@ -575,7 +575,7 @@ window.ABHC_QUESTIONS = [
     id: "mm-1",
     topic: "mmm-safety",
     level: "E-7",
-    question: "Which directive is the Ships' Maintenance and Material Management (3-M) Manual listed on the January 2027 ABH E-7 bibliography?",
+    question: "Which directive is the Ships' Maintenance and Material Management (3-M) Manual governing shipboard PMS, spot checks, and CSMP?",
     options: [
       "OPNAVINST 4790.4F",
       "NAVSEAINST 4790.8D",
@@ -605,7 +605,7 @@ window.ABHC_QUESTIONS = [
     id: "mm-3",
     topic: "mmm-safety",
     level: "E-7",
-    question: "How do OPNAVINST 5100.19F and OPNAV M-5100.23 differ in scope on the ABH E-7 bibliography?",
+    question: "How do OPNAVINST 5100.19F and OPNAV M-5100.23 differ in operational scope across the Navy?",
     options: [
       "5100.19F covers Forces Afloat (Sec A, B, D); M-5100.23 covers Navy SOH (Ch 4)",
       "5100.19F covers shore airfields only; M-5100.23 covers submarines exclusively",

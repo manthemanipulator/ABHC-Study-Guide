@@ -187,16 +187,16 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-19",
     topic: "flight-ops",
     level: "E-7",
-    question: "During LPD/ESB flight quarters, which Appendix of NAVAIR 00-80T-126 is explicitly listed on the January 2027 ABH E-7 bibliography?",
+    question: "During LPD/ESB flight quarters under NAVAIR 00-80T-126, which factor most demands tight coordination between Bridge, Pri-Fly/Control, and LSEs during helicopter recovery?",
     options: [
-      "Appendix G",
-      "Appendix P",
-      "Appendix C",
-      "Appendix K"
+      "Multiple simultaneous bow catapult tracks clearing the landing area at launch",
+      "Compact landing spots, superstructure air-wake turbulence, and deck-motion limits",
+      "High-pressure arresting wire retraction speeds across an angled steel flight deck",
+      "Automated shore-based threshold lighting alignment during daytime deck landings"
     ],
     answer: 1,
-    ref: "NAVAIR 00-80T-126 (App P; Ch 5, 6, 10)",
-    rationale: "Appendix P (along with Chapters 5, 6, and 10) of NAVAIR 00-80T-126 is specified on the Jan 2027 E-7 bibliography. (Appendix G is on LHA/LHD 00-80T-106.)"
+    ref: "NAVAIR 00-80T-126 (Ch 5, 6, 10)",
+    rationale: "LPD and ESB decks have limited spot footprints, pronounced superstructure air-wake, and strict pitch/roll/wind envelopes requiring disciplined LSE, Control, and Bridge coordination."
   },
   {
     id: "fo-20",
@@ -367,16 +367,16 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "fo-31",
     topic: "flight-ops",
     level: "E-7",
-    question: "Which two NATOPS references pair together to govern CV/CVN versus LHA/LHD flight operations on the January 2027 bibliography?",
+    question: "Which two NATOPS manuals pair together to govern CV/CVN versus LHA/LHD shipboard flight operations?",
     options: [
-      "00-80T-105 (CV: Ch 3, 5, 7, 8) and 00-80T-106 (LHA/LHD: App G; Ch 2, 5, 6, 7, 9, 11)",
-      "00-80R-14 (Crash/Fire/Rescue) and 00-80R-19 (Ashore Firefighting Procedures)",
-      "00-80T-126 (Air-Capable Ships) and 00-80T-113 (Aircraft Signals Manual)",
-      "17-1-537 (Aircraft Securing) and 19-1-163 (A/S32A-49 Tow Tractor Manual)"
+      "00-80T-105 (CV NATOPS) and 00-80T-106 (LHA/LHD NATOPS)",
+      "00-80R-14 (Crash/Fire/Rescue) and 00-80R-19 (Afloat Salvage)",
+      "00-80T-126 (LPD/ESB Ops) and 00-80T-113 (Aircraft Signals)",
+      "17-1-537 (Aircraft Securing) and 19-1-163 (Tow Tractor Manual)"
     ],
     answer: 0,
-    ref: "Jan 2027 ABH E-7 Bibliography",
-    rationale: "Knowing the exact bib scope helps focus study time: 00-80T-105 covers CV Chapters 3, 5, 7, 8; 00-80T-106 covers LHA/LHD Appendix G and Chapters 2, 5, 6, 7, 9, 11."
+    ref: "NAVAIR 00-80T-105 / 00-80T-106",
+    rationale: "NAVAIR 00-80T-105 governs CV flight operations, while NAVAIR 00-80T-106 governs LHA/LHD amphibious flight operations."
   },
 
   // ===================== AIRCRAFT HANDLING (ah-7 to ah-30) =====================
@@ -609,7 +609,7 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "ah-22",
     topic: "aircraft-handling",
     level: "E-7",
-    question: "Why does `NAVAIR 17-1-537` appear on every ABH E-7 bibliography alongside `NAVAIR 00-80T-120`?",
+    question: "What technical function does `NAVAIR 17-1-537` govern alongside `NAVAIR 00-80T-120` during aircraft handling evolutions?",
     options: [
       "It defines the operational procedures for A/S32A-49 shipboard tow tractors and ballast plates",
       "It establishes visual landing aids alignment and certification standards for carrier decks",

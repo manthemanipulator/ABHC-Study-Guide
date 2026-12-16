@@ -112,16 +112,16 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
     id: "sa-30",
     topic: "shore-air-terminal",
     level: "E-7",
-    question: "Which edition of NAVAIR 51-5-31 governs ashore E28 Emergency Runway Arresting Gear readiness after superseding the 2020 publication?",
+    question: "What operational capability does the E28 Emergency Runway Arresting Gear (NAVAIR 51-5-31) provide at shore-based naval airfields?",
     options: [
-      "NAVAIR 51-5-31 dated 15 JUN 2016",
-      "NAVAIR 51-5-31 dated 01 APR 2025",
-      "NAVAIR 51-5-31 dated 01 SEP 2026",
-      "NAVAIR 51-5-31 dated 05 APR 2025"
+      "Primary normal daily recovery braking for every scheduled transport arrival",
+      "Emergency energy-absorbing arrestment for tailhook-equipped aircraft needing deceleration",
+      "Automated crosswind steering guidance during low-visibility taxi evolutions",
+      "Continuous centerline lighting backup when airfield power generators fail"
     ],
-    answer: 2,
-    ref: "NAVAIR 51-5-31 (01 SEP 2026, WP 003 00 / 004 00)",
-    rationale: "The 01 SEP 2026 edition of NAVAIR 51-5-31 supersedes the 2020 issue and establishes current inspection, maintenance, and readiness criteria for E28 Emergency Runway Arresting Gear."
+    answer: 1,
+    ref: "NAVAIR 51-5-31 (WP 003 00 / 004 00)",
+    rationale: "The E28 is a shore-based emergency runway arresting gear system designed to safely absorb kinetic energy and stop tailhook-equipped aircraft during aborted takeoffs or emergency landings."
   },
   {
     id: "sa-31",
