@@ -11,7 +11,7 @@ window.ABHC_FLASHCARDS = [
   { id: "fc-ah-1", topic: "aircraft-handling", front: "Flight Deck Jersey Colors: Blue, Yellow, Purple, Green", back: "• Blue: Plane handlers, chocks/chains, tractor drivers\n• Yellow: Directors, LSEs, Handling/Catapult/AG officers\n• Purple: Fuels (Grapes)\n• Green: Catapult/AG crew, maintenance, hook runners, photographers", ref: "00-80T-120 / 14353A" },
   { id: "fc-ah-2", topic: "aircraft-handling", front: "Flight Deck Jersey Colors: Red, Brown, White", back: "• Red: Crash & Salvage, Firefighting, Ordnance, EOD\n• Brown: Plane Captains / Air Wing Line\n• White: Safety, Medical, QA, Final Checkers, Visitors, LOX", ref: "00-80T-120 / 14353A" },
   { id: "fc-ah-3", topic: "aircraft-handling", front: "Which Work Packages of NAVAIR 17-1-537 (Aircraft Securing & Handling) are on the Jan 2027 bib?", back: "Work Packages 005 00, 006 00, 007 00, and 009 00.", ref: "NAVAIR 17-1-537" },
-  { id: "fc-ah-4", topic: "aircraft-handling", front: "What equipment is covered by NAVAIR 19-1-163 (WP 003 00)?", back: "Shipboard Tow Tractor A/S32A-49 (STT50 TEC GPMM) and Ballast Plate GSU-383/E. (Flagged: missing from local archive.)", ref: "NAVAIR 19-1-163" },
+  { id: "fc-ah-4", topic: "aircraft-handling", front: "What equipment is covered by NAVAIR 19-1-163 (WP 003 00)?", back: "Shipboard Tow Tractor A/S32A-49 (STT50 TEC GPMM) and Ballast Plate GSU-383/E (14 June 2023).", ref: "NAVAIR 19-1-163" },
   { id: "fc-ah-5", topic: "aircraft-handling", front: "What is NAVAIR 00-80T-96 (WP 005 00)?", back: "U.S. Navy Support Equipment Common Basic Handling & Safety Manual (2025).", ref: "NAVAIR 00-80T-96" },
 
   // Firefighting Afloat
@@ -37,7 +37,7 @@ window.ABHC_FLASHCARDS = [
 
   // Shore-Based & Air Terminal
   { id: "fc-sa-1", topic: "shore-air-terminal", front: "Manual & WP for Shore-Based Airfield Marking & Lighting?", back: "NAVAIR 51-50AAA-2 (with Change-3), Work Package 003 13.", ref: "NAVAIR 51-50AAA-2" },
-  { id: "fc-sa-2", topic: "shore-air-terminal", front: "Manual & WPs for E28 Emergency Runway Arresting Gear?", back: "NAVAIR 51-5-31 (2020), Work Packages 003 00 and 004 00. (Flagged: missing from local archive.)", ref: "NAVAIR 51-5-31" },
+  { id: "fc-sa-2", topic: "shore-air-terminal", front: "Manual & WPs for E28 Emergency Runway Arresting Gear?", back: "NAVAIR 51-5-31 (01 SEP 2026 supersedes 2020), Work Packages 003 00 and 004 00.", ref: "NAVAIR 51-5-31" },
   { id: "fc-sa-3", topic: "shore-air-terminal", front: "Instruction for U.S. Navy Air Terminal Procedures?", back: "OPNAVINST 4660.3B (22 Mar 2019) — covers facilities, ATO, passenger/baggage screening, cargo/HAZMAT, mail, and MEDEVAC.", ref: "OPNAVINST 4660.3B" },
   { id: "fc-sa-4", topic: "shore-air-terminal", front: "Airfield lighting colors: Runway edge vs. Taxiway edge?", back: "• Runway edge: White (amber/yellow in caution zones)\n• Taxiway edge: Blue", ref: "NAVAIR 51-50AAA-2" },
   { id: "fc-sa-5", topic: "shore-air-terminal", front: "Key HAZMAT air terminal checks before clearing cargo?", back: "Declaration/certification accuracy, compliant packaging & labels, compatibility segregation, weight & balance, and pilot-in-command notification.", ref: "OPNAVINST 4660.3B" },

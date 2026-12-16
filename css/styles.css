@@ -688,6 +688,16 @@ tr:hover td {
   margin-top: 18px;
 }
 
+.wn-item {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
 /* Responsive */
 @media (max-width: 960px) {
   .app-shell {

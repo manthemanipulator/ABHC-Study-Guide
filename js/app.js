@@ -2,18 +2,20 @@
 (() => {
   "use strict";
 
-  const APP_VERSION = "2026.12.14";
+  const APP_VERSION = "2026.12.15";
   const STORAGE_KEY = "abhc_e7_study_guide_v1";
   const TOPICS = window.ABHC_TOPICS || [];
   const BIB = window.ABHC_BIB || [];
   const QUESTIONS = window.ABHC_QUESTIONS || [];
   const FLASHCARDS = window.ABHC_FLASHCARDS || [];
   const CHEATSHEETS = window.ABHC_CHEATSHEETS || [];
+  const WHATS_NEW = window.ABHC_WHATS_NEW || [];
   const JERSEYS = window.FLIGHT_DECK_JERSEYS || [];
 
   const defaultState = () => ({
     theme: "system",
     seenWelcome: false,
+    lastSeenVersion: null,
     examDate: "2027-01-21",
     // Candidate enters their own NSIPS percentiles (0–99 or null) — stays strictly in their browser
     percentiles: {
@@ -185,6 +187,7 @@
       case "cheatsheets": return renderCheatsheets();
       case "bib": return renderBib();
       case "profile": return renderProfile();
+      case "whats-new": return renderWhatsNew();
     }
   }
 
@@ -213,14 +216,24 @@
         </div>
       </div>
 
-      <div class="banner banner-amber">
-        <div>⚠</div>
-        <div>
-          <strong>Manual Status Alert:</strong>
-          ${pendingCount > 0 ? `<strong>${pendingCount} pending update${pendingCount === 1 ? "" : "s"}</strong> and ` : ""}<strong>${missingCount} missing from local archive</strong> (NAVAIR 19-1-163 &amp; 51-5-31).
-          <a href="#" data-go="bib">Open Bib Tracker →</a>
+      ${pendingCount === 0 && missingCount === 0 ? `
+        <div class="banner banner-sky" style="background:var(--green-soft); border-color:rgba(34,197,94,0.38);">
+          <div>✅</div>
+          <div>
+            <strong>Bibliography Complete:</strong> All <strong>${BIB.length} of ${BIB.length}</strong> January 2027 E-7 references are verified current in the archive.
+            <a href="#" data-go="bib">Open Bib Tracker →</a>
+          </div>
         </div>
-      </div>
+      ` : `
+        <div class="banner banner-amber">
+          <div>⚠</div>
+          <div>
+            <strong>Manual Status Alert:</strong>
+            ${pendingCount > 0 ? `<strong>${pendingCount} pending update${pendingCount === 1 ? "" : "s"}</strong>${missingCount > 0 ? " and " : ""}` : ""}${missingCount > 0 ? `<strong>${missingCount} missing from local archive</strong>` : ""}.
+            <a href="#" data-go="bib">Open Bib Tracker →</a>
+          </div>
+        </div>
+      `}
 
       <div class="grid-4 mt-2">
         <div class="card">
@@ -454,7 +467,8 @@
                 <option value="15" ${String(quiz.count) === "15" ? "selected" : ""}>15 Questions</option>
                 <option value="25" ${String(quiz.count) === "25" ? "selected" : ""}>25 Questions</option>
                 <option value="50" ${String(quiz.count) === "50" ? "selected" : ""}>50 Questions</option>
-                <option value="all" ${String(quiz.count) === "all" ? "selected" : ""}>All Matching (175-Q Full Mock)</option>
+                <option value="175" ${String(quiz.count) === "175" ? "selected" : ""}>175 Questions (Full Mock Exam)</option>
+                <option value="all" ${String(quiz.count) === "all" ? "selected" : ""}>All Matching (up to 350)</option>
               </select>
             </label>
           </div>
@@ -999,6 +1013,59 @@
     });
   }
 
+  // ===================== WHAT'S NEW =====================
+  function renderWhatsNew() {
+    const el = document.getElementById("view-whats-new");
+    el.innerHTML = `
+      <div class="page-header">
+        <div>
+          <h1>What's New</h1>
+          <p>Current Version: <strong>${escapeHtml(APP_VERSION)}</strong> · Plain-English update guide</p>
+        </div>
+        <button class="btn btn-primary" data-go="quiz">Start Practice Quiz</button>
+      </div>
+
+      <div class="banner banner-sky">
+        <div>💡</div>
+        <div>
+          <strong>Seeing an old version on your phone?</strong> Pull down to refresh the page (or close and reopen the browser tab). Check the bottom of the menu — it should say <strong>${escapeHtml(APP_VERSION)}</strong>. Your saved progress will stay safe.
+        </div>
+      </div>
+
+      <div class="stack mt-2">
+        ${WHATS_NEW.map(rel => `
+          <div class="card">
+            <div class="row-between" style="margin-bottom:12px;">
+              <h2 style="margin:0;">Version ${escapeHtml(rel.version)}</h2>
+              <span class="badge ${rel.version === APP_VERSION ? "badge-green" : "badge-neutral"}">${escapeHtml(rel.label)}</span>
+            </div>
+            <div class="stack" style="gap:10px;">
+              ${rel.highlights.map(h => `
+                <div class="wn-item">
+                  <strong>${escapeHtml(h.title)}</strong>
+                  <div class="small muted">${escapeHtml(h.detail)}</div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `).join("")}
+      </div>
+
+      <div class="card-flat mt-2">
+        <h3>Quick Start Tips (No Account Needed)</h3>
+        <ul class="cs-list small muted">
+          <li><strong>Step 1:</strong> Open <strong>My Profile</strong> and type your percentiles from your last NSIPS Profile Sheet (stays only on your device).</li>
+          <li><strong>Step 2:</strong> Tap <strong>Start Priority Quiz</strong> — weaker topics show up more often automatically.</li>
+          <li><strong>Step 3:</strong> Use <strong>Flashcards</strong> and <strong>Quick Ref</strong> for fast daily review before watch.</li>
+          <li><strong>Switching Devices?</strong> Use <strong>Export JSON / Import JSON</strong> in <strong>My Profile</strong> to copy your progress between phone and laptop.</li>
+        </ul>
+      </div>
+    `;
+    el.querySelectorAll("[data-go]").forEach(btn => {
+      btn.addEventListener("click", () => navigate(btn.dataset.go));
+    });
+  }
+
   // ===================== GLOBAL LISTENERS =====================
   function init() {
     applyTheme();
@@ -1074,9 +1141,66 @@
     renderDashboard();
   }
 
+  function maybeShowWhatsNewModal() {
+    if (state.lastSeenVersion === APP_VERSION || !WHATS_NEW.length) return;
+    if (document.getElementById("whatsNewModal") || document.getElementById("welcomeModal")) return;
+
+    const latest = WHATS_NEW[0];
+    const backdrop = document.createElement("div");
+    backdrop.className = "modal-backdrop";
+    backdrop.id = "whatsNewModal";
+    backdrop.setAttribute("role", "dialog");
+    backdrop.setAttribute("aria-modal", "true");
+    backdrop.setAttribute("aria-labelledby", "whatsNewTitle");
+    backdrop.innerHTML = `
+      <div class="modal-card" style="max-width:520px; max-height:86vh; overflow-y:auto;">
+        <div class="row-between" style="margin-bottom:8px;">
+          <span class="badge badge-green">What's New</span>
+          <span class="xs muted" style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">v${escapeHtml(latest.version)}</span>
+        </div>
+        <h2 id="whatsNewTitle">Study Guide Updated</h2>
+        <p class="small">Here is what changed in this update (you can reopen this anytime from <strong>What's New</strong> in the menu):</p>
+        <div class="stack" style="gap:9px; margin:12px 0;">
+          ${latest.highlights.map(h => `
+            <div class="wn-item">
+              <strong class="small">${escapeHtml(h.title)}</strong>
+              <div class="xs muted">${escapeHtml(h.detail)}</div>
+            </div>
+          `).join("")}
+        </div>
+        <p class="xs muted" style="margin:10px 0 0;">
+          Tip: If a device ever shows an older date at the bottom of the menu, refresh the page — your saved scores stay safe.
+        </p>
+        <div class="modal-actions">
+          <button class="btn btn-primary" id="wnClose" type="button">Got It</button>
+          <button class="btn btn-ghost" id="wnViewAll" type="button">Open Full What's New</button>
+        </div>
+      </div>
+    `;
+
+    const close = openTab => {
+      state.lastSeenVersion = APP_VERSION;
+      saveState();
+      backdrop.remove();
+      document.removeEventListener("keydown", onEsc);
+      if (openTab) navigate("whats-new");
+    };
+    const onEsc = e => {
+      if (e.key === "Escape") close(false);
+    };
+
+    backdrop.querySelector("#wnClose").addEventListener("click", () => close(false));
+    backdrop.querySelector("#wnViewAll").addEventListener("click", () => close(true));
+    backdrop.addEventListener("click", e => {
+      if (e.target === backdrop) close(false);
+    });
+    document.addEventListener("keydown", onEsc);
+    document.body.appendChild(backdrop);
+  }
+
   function maybeShowWelcomeModal() {
-    if (state.seenWelcome || hasProfileData()) return;
-    if (document.getElementById("welcomeModal")) return;
+    if (state.seenWelcome || hasProfileData()) return false;
+    if (document.getElementById("welcomeModal")) return true;
 
     const backdrop = document.createElement("div");
     backdrop.className = "modal-backdrop";
@@ -1103,6 +1227,7 @@
 
     const close = goProfile => {
       state.seenWelcome = true;
+      state.lastSeenVersion = APP_VERSION;
       saveState();
       backdrop.remove();
       document.removeEventListener("keydown", onEsc);
@@ -1119,10 +1244,12 @@
     });
     document.addEventListener("keydown", onEsc);
     document.body.appendChild(backdrop);
+    return true;
   }
 
   document.addEventListener("DOMContentLoaded", () => {
     init();
-    maybeShowWelcomeModal();
+    const showedWelcome = maybeShowWelcomeModal();
+    if (!showedWelcome) maybeShowWhatsNewModal();
   });
 })();

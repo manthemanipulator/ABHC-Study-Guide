@@ -180,7 +180,7 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
       "Preventive inspections satisfy supply inventory audits and verify that spare purchase tapes have not exceeded shelf-life limits"
     ],
     answer: 1,
-    ref: "NAVAIR 51-5-31 (WP 003 00, 004 00 — verify once obtained)",
+    ref: "NAVAIR 51-5-31 (WP 003 00, 004 00)",
     rationale: "Like life-saving parachutes, arresting gear cannot wait until an emergency to reveal worn tapes, hydraulic leaks, or loose anchors."
   },
   {
@@ -195,7 +195,7 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
       "Complete the post-maintenance operational checklist, verify FOD clearance, and confirm status with Tower / Airfield Ops"
     ],
     answer: 3,
-    ref: "NAVAIR 51-5-31 (verify once obtained)",
+    ref: "NAVAIR 51-5-31 (WP 003 00, 004 00)",
     rationale: "Airfield Ops and pilots rely on accurate published arresting gear status; verified checklists and positive comms prevent surprise failures."
   },
   {

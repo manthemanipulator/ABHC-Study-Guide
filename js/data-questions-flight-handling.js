@@ -677,7 +677,7 @@ window.ABHC_QUESTIONS = (window.ABHC_QUESTIONS || []).concat([
       "Protecting the tractor battery compartment from jet blast heat during flight deck staging"
     ],
     answer: 0,
-    ref: "NAVAIR 19-1-163 (WP 003 00 — verify once manual obtained)",
+    ref: "NAVAIR 19-1-163 (WP 003 00)",
     rationale: "Adequate tractor ballast prevents wheelspin, sliding, and jackknifing when towing heavy aircraft on slick steel decks. Verify exact specs once 19-1-163 is obtained."
   },
   {

@@ -153,7 +153,7 @@ window.ABHC_QUESTIONS = [
       "NAVAIR 51-5-31 (WP 004 00)"
     ],
     answer: 1,
-    ref: "NAVAIR 19-1-163 (WP 003 00) — missing from local archive",
+    ref: "NAVAIR 19-1-163 (WP 003 00)",
     rationale: "NAVAIR 19-1-163 (2023), Work Package 003 00 covers intermediate maintenance/operation of the A/S32A-49 (STT50 TEC GPMM) tow tractor and GSU-383/E ballast plate."
   },
   {
@@ -491,7 +491,7 @@ window.ABHC_QUESTIONS = [
       "NAVAIR 51-50AAA-2, WP 003 13 and 004 00"
     ],
     answer: 2,
-    ref: "NAVAIR 51-5-31 (2020), WP 003 00 & 004 00 — missing from local archive",
+    ref: "NAVAIR 51-5-31 (WP 003 00 & 004 00)",
     rationale: "NAVAIR 51-5-31 (2020), Work Packages 003 00 and 004 00 cover the E28 Emergency Runway Arresting Gear."
   },
   {

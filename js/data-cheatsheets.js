@@ -20,7 +20,7 @@ window.ABHC_CHEATSHEETS = [
       "<strong>Restraining Devices (17-1-537):</strong> Check WP 005 00, 006 00, 007 00, 009 00. Inspect every chain, hook, and quick-release prior to use — immediately remove & tag defective gear.",
       "<strong>Heavy Weather Escalation:</strong> Verify aircraft-specific chain counts, tie-down point locations, symmetric angles, and tensioning. Confirm chocks + parking brakes + gust locks where applicable.",
       "<strong>Towing Discipline:</strong> Qualified/licensed operators only (00-80T-96 WP 005 00). Dedicated wing/tail walkers with whistles, clear sightlines, positive stop authority, and controlled speed.",
-      "<strong>Gap Reminder:</strong> Obtain <code>NAVAIR 19-1-163</code> (WP 003 00) for A/S32A-49 tow tractor & GSU-383/E ballast plate details."
+      "<strong>Archive Status:</strong> <code>NAVAIR 19-1-163</code> (14 June 2023) verified locally — focus review on WP 003 00 for A/S32A-49 tow tractor & GSU-383/E ballast plate."
     ]
   },
   {
@@ -66,7 +66,7 @@ window.ABHC_CHEATSHEETS = [
       "<strong>Airfield Lighting Colors:</strong> Runway edge = <strong>White</strong> (amber/yellow in caution segments). Taxiway edge = <strong>Blue</strong>.",
       "<strong>E28 Arresting Gear (51-5-31):</strong> Inspect pendant, tape, and anchoring after every arrestment before placing back in battery; coordinate runway status with Tower/Airfield Ops.",
       "<strong>Air Terminal HAZMAT (4660.3B):</strong> Verify declarations, packaging/labeling, compatibility segregation, weight & balance, and pilot-in-command notification before loading.",
-      "<strong>Gap Reminder:</strong> Obtain <code>NAVAIR 51-5-31</code> for E28 Arresting Gear WP 003 00 / 004 00 details."
+      "<strong>Archive Status:</strong> <code>NAVAIR 51-5-31</code> (01 SEP 2026, superseding 2020) verified locally — focus review on WP 003 00 &amp; 004 00."
     ]
   },
   {

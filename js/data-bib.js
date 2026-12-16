@@ -166,8 +166,8 @@ window.ABHC_BIB = [
     title: "IM Operation & Maintenance w/ IPB — Shipboard Tow Tractor A/S32A-49 (STT50 TEC GPMM) & Ballast Plate GSU-383/E",
     scope: "Work Package 003 00",
     topics: ["aircraft-handling"],
-    status: "missing",
-    localNote: "Not found in local manuals folder — obtain before exam."
+    status: "current",
+    localNote: "19-1-163.pdf (14 June 2023) verified in archive."
   },
   {
     id: "51-50aaa-2",
@@ -184,8 +184,8 @@ window.ABHC_BIB = [
     title: "E28 Emergency Runway Arresting Gear",
     scope: "Work Packages 003 00, 004 00",
     topics: ["shore-air-terminal"],
-    status: "missing",
-    localNote: "Not found in local manuals folder — obtain before exam."
+    status: "current",
+    localNote: "51-5-31 01SEP26.pdf (newer edition superseding 10 Jan 2020) verified in archive."
   },
   {
     id: "navedtra-14353a",

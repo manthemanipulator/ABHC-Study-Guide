@@ -7,7 +7,7 @@ A clean, zero-backend, shareable **GitHub Pages** study guide built specifically
 ## Features
 
 - **Dashboard** — Exam countdown, 175-question topic blueprint, mastery progress bars, and live alert for pending/missing bibliography manuals.
-- **Practice Quiz (175 E-7 Questions — Full Mock Exam Bank)** — Chief-level supervisory judgment and technical fundamentals matched 1:1 to the real 175-question exam blueprint across all 7 topics, with manual citations, rationales, and **Weighted to My Profile** mode.
+- **Practice Quiz (350 E-7 Questions — 2× Full Exam Bank)** — Chief-level supervisory judgment and technical fundamentals matched 2:1 to the real 175-question exam blueprint across all 7 topics, with balanced-length Navy-exam distractors, runtime option shuffling, manual citations, rationales, and **Weighted to My Profile** mode.
 - **Active Recall Flashcards (35 Cards)** — Flip cards with keyboard shortcuts (`Space`, `←`/`→`, `K`, `R`) and review filtering.
 - **Quick-Reference Cheat Sheets** — High-yield study bullets for all 7 topics plus a color-coded Flight Deck Jersey guide.
 - **January 2027 Bibliography Tracker (22 Refs)** — Exact chapter/appendix/work-package scope, archive verification status, search/filter, and per-user completion checkboxes.
@@ -37,11 +37,8 @@ A clean, zero-backend, shareable **GitHub Pages** study guide built specifically
 
 ## Current Bibliography Status Notes (Jan 2027)
 
-- **Verified Current Locally (20 of 22):**
-  - All NATOPS, VLA, TRAMAN, `NSTM 555 Vol 1 Rev 17` (`30SEP23`), `NSTM 634 Vol 1` (confirmed current), `NAVSEAINST 4790.8D`, `OPNAVINST 4660.3B`, `OPNAVINST 5100.19F`, and `OPNAV M-5100.23` (confirm Change-3).
-- **Still Missing From Local Reference Folder (2 of 22):**
-  - `NAVAIR 19-1-163 (2023)` — WP 003 00 (A/S32A-49 Tow Tractor)
-  - `NAVAIR 51-5-31 (2020)` — WP 003 00, 004 00 (E28 Emergency Runway Arresting Gear)
+- **Verified Current Locally (22 of 22 — Complete!):**
+  - Every single reference on the January 2027 ABH E-7 Bibliography is verified locally (note: `NAVAIR 51-50AAA-2` and `OPNAV M-5100.23` are worth confirming Change-3 inclusion; `00-80R-19` and `51-5-31` are newer 2026 editions superseding the bib dates).
 
 ## Contributing Questions
 
